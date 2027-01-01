@@ -1,0 +1,12 @@
+<resources>
+    <string name="soul_guest">المتابعة كضيف</string>
+    <string name="soul_guest_description">ابحث دون حساب Google أو خادم للحسابات المؤقتة. تتطلب بعض التنزيلات والتحديثات حساب Google.</string>
+    <string name="soul_pointer">الأسهم لتحريك المؤشر  ·  موافق للاختيار  ·  القائمة للتنقل بين الحقول</string>
+    <string name="soul_focus">أعلى وأسفل للتنقل بين الحقول  ·  موافق للاختيار  ·  القائمة لإظهار المؤشر</string>
+    <string name="soul_guest_label">ضيف</string>
+    <string name="soul_guest_status">لا يوجد حساب Google مرتبط</string>
+    <string name="soul_guest_tip">ابحث كضيف أو جرّب الدخول المجهول عبر خادم أورورا.</string>
+    <string name="soul_anon_desc">يستخدم الدخول المجهول خادمك المحدد أو خادم أورورا. إذا تعذّر الاتصال بالخدمة سيفتح البحث كضيف.</string>
+    <string name="soul_guest_fallback">تعذّر الدخول المجهول. فُتح البحث كضيف. قد تحتاج بعض التنزيلات إلى حساب Google.</string>
+    <string name="soul_refused">رفض الخادم الدخول المجهول (403). اختر المتابعة كضيف أو راجع إعدادات الخادم.</string>
+</resources>

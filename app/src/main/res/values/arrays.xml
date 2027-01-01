@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ SPDX-FileCopyrightText: 2021 Aurora OSS
+  ~ SPDX-FileCopyrightText: 2023 grrfe <grrfe@420blaze.it>
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+<resources>
+    <string-array name="pref_updates_auto">
+        <item>@string/pref_updates_auto_off</item>
+        <item>@string/pref_updates_auto_notify</item>
+        <item>@string/pref_updates_auto_install</item>
+    </string-array>
+
+    <string-array name="pref_updates_auto_desc">
+        <item>@string/pref_updates_auto_off_desc</item>
+        <item>@string/pref_updates_auto_notify_desc</item>
+        <item>@string/pref_updates_auto_install_desc</item>
+    </string-array>
+
+    <string-array name="pref_updates_check_frequency_options">
+        <item>@string/pref_updates_check_frequency_3h</item>
+        <item>@string/pref_updates_check_frequency_6h</item>
+        <item>@string/pref_updates_check_frequency_12h</item>
+        <item>@string/pref_updates_check_frequency_24h</item>
+        <item>@string/pref_updates_check_frequency_3d</item>
+        <item>@string/pref_updates_check_frequency_7d</item>
+        <item>@string/pref_updates_check_frequency_15d</item>
+    </string-array>
+
+    <string-array name="pref_theme_style">
+        <item>@string/pref_theme_style_system</item>
+        <item>@string/pref_theme_style_light</item>
+        <item>@string/pref_theme_style_dark</item>
+    </string-array>
+
+    <string-array name="pref_default_tab">
+        <item>@string/title_apps</item>
+        <item>@string/title_games</item>
+        <item>@string/title_updates</item>
+    </string-array>
+
+    <string-array name="pref_vending_version" translatable="false">
+        <item>@string/pref_vending_version_device</item>
+        <item>7.9.80.Q-all [0] [PR] 159305549</item>
+        <item>22.0.17-21 [0] [PR] 332555730</item>
+    </string-array>
+
+    <string-array name="pref_vending_version_codes" translatable="false">
+        <item>-1</item>
+        <item>80798000</item>
+        <item>82201710</item>
+    </string-array>
+</resources>

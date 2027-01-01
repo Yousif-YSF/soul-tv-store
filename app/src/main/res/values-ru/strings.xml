@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="action_share">Поделиться</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_restart">Перезапустить</string>
+    <string name="action_pending">Ожидает</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_next">Далее</string>
+    <string name="action_leave">Покинуть</string>
+    <string name="action_later">Позже</string>
+    <string name="action_join">Войти</string>
+    <string name="action_installing">Установка</string>
+    <string name="action_install">Установить</string>
+    <string name="action_grant">Выдать</string>
+    <string name="action_granted">Выдано</string>
+    <string name="action_finish">Готово</string>
+    <string name="action_filter_rating">Рейтинги</string>
+    <string name="action_export">Экспортировать</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_clear">Очистить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="about_libera">Liberapay</string>
+    <string name="about_gitlab">GitLab</string>
+    <string name="about_bitcoin_eth">Ethereum</string>
+    <string name="about_fdroid">F-Droid</string>
+    <string name="about_bitcoin_btc">Bitcoin</string>
+    <string name="about_bhim">BHIM - UPI</string>
+    <string name="about_bitcoin_bch">Bitcoin Сash</string>
+    <string name="about_telegram">Telegram</string>
+    <string name="action_blacklist_add">Скрыть это приложение</string>
+    <string name="action_back">Назад</string>
+    <string name="account_login_using">Войти с помощью</string>
+    <string name="account_google">Google</string>
+    <string name="account_anonymous">Анонимный</string>
+    <string name="about_telegram_summary">Присоединяйтесь к группе поддержки Aurora для обсуждения или предложений.</string>
+    <string name="about_xda_summary">Присоединяйтесь к обсуждению Aurora Store в теме.</string>
+    <string name="about_xda">Форумы XDA</string>
+    <string name="about_paypal_summary">Пожертвовать через PayPal</string>
+    <string name="about_libera_summary">Стать спонсором на Liberapay</string>
+    <string name="about_gitlab_summary">Исходный код Aurora Store в Aurora OSS на GitLab.</string>
+    <string name="about_fdroid_summary">Скачать Aurora Store из репозитория F-Droid.</string>
+    <string name="about_bhim_summary">Пожертвовать через UPI</string>
+    <string name="installer_status_failure_blocked">Android заблокировал установку</string>
+    <string name="installer_service_misconfigured">Сначала установите Aurora Services и предоставьте все разрешения.</string>
+    <string name="installer_service_unavailable">Установите Aurora Services 1.0.9 или новее, либо смените установщик.</string>
+    <string name="installer_service_available">Aurora Services доступны и готовы к установке.</string>
+    <string name="installer_root_unavailable">У приложения Aurora Store нет прав root. Разрешите их в вашем менеджере прав root, а затем попробуйте снова.</string>
+    <string name="filter_review_two">Две</string>
+    <string name="filter_review_three">Три</string>
+    <string name="filter_review_one">Одна</string>
+    <string name="filter_review_four">Четыре</string>
+    <string name="filter_review_five">Пять</string>
+    <string name="filter_review_all">Все</string>
+    <string name="exodus_view_report">Посмотреть отчет</string>
+    <string name="exodus_progress">Проверка трекеров…</string>
+    <string name="exodus_powered">При поддержке Exodus Privacy</string>
+    <string name="exodus_no_tracker">Не содержит известных трекеров</string>
+    <string name="download_queued">В очереди</string>
+    <string name="download_none">Нет загрузок</string>
+    <string name="download_force_clear_all">Принудительно очистить все</string>
+    <string name="download_failed">Ошибка загрузки</string>
+    <string name="download_eta_calculating">Расчет</string>
+    <string name="download_completed">Загружено</string>
+    <string name="download_canceled">Отменено</string>
+    <string name="download_cancel_all">Отменить все</string>
+    <string name="details_think_this_app">Что вы думаете об этом приложении\?</string>
+    <string name="details_ratings">Рейтинг и отзывы</string>
+    <string name="details_privacy">Конфиденциальность</string>
+    <string name="details_permission">Разрешение</string>
+    <string name="details_paid">Платное</string>
+    <string name="details_no_updates">Нет доступных обновлений</string>
+    <string name="details_no_permission">Нет разрешений</string>
+    <string name="details_no_dependencies">Нет зависимостей</string>
+    <string name="details_no_ads">Без рекламы</string>
+    <string name="details_more_about_app">Больше о приложении</string>
+    <string name="details_gsf_dependent">Требуется GSF</string>
+    <string name="details_free">Бесплатно</string>
+    <string name="details_dev_website">Веб-сайт</string>
+    <string name="details_dev_profile">Профиль разработчика</string>
+    <string name="details_dev_email">Электронная почта</string>
+    <string name="details_dev_details">Связь с разработчиком</string>
+    <string name="details_dev_address">Адрес</string>
+    <string name="details_description">Описание</string>
+    <string name="details_dependencies">Зависимости</string>
+    <string name="details_contains_ads">Содержит рекламу</string>
+    <string name="details_changelog_unavailable">Журнал изменений не представлен</string>
+    <string name="details_changelog">Журнал изменений</string>
+    <string name="details_beta_delay">Регистрация может занять некоторое время, вы можете проверить статус позже.</string>
+    <string name="details_beta_description">Вы увидите новые функции и ошибки раньше остальных. Оставляйте свои отзывы разработчикам, чтобы помочь им улучшить работу.</string>
+    <string name="details_beta_available">Войти в программу бета-тестирования?</string>
+    <string name="details_beta_subscribed">Вы бета-тестер</string>
+    <string name="details_beta">Бета-тестирование</string>
+    <string name="action_whitelist">Показать это приложение снова</string>
+    <string name="action_update_all">Обновить все</string>
+    <string name="action_update">Обновить</string>
+    <string name="action_info">Информация о приложении</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="title_spoof_manager">Менеджер подмены</string>
+    <string name="pref_install_mode_session">Установка с помощью сессии (Android 5+)</string>
+    <string name="menu_terms">Условия предоставления услуг</string>
+    <string name="filter_review_positive">Положительный</string>
+    <string name="filter_review_critical">Отрицательный</string>
+    <string name="action_post">Отправить</string>
+    <string name="toast_clipboard_copied">Скопировано в буфер обмена</string>
+    <string name="toast_anonymous_restriction">Недоступно когда анонимно</string>
+    <string name="title_updates">Обновления</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_installed">Установлено</string>
+    <string name="title_installation">Установка</string>
+    <string name="title_games">Игры</string>
+    <string name="title_download_manager">Скачивания</string>
+    <string name="title_device">Устройство</string>
+    <string name="title_blacklist_manager">Скрытые приложения</string>
+    <string name="title_apps_games">Мои приложения и игры</string>
+    <string name="title_apps">Приложения</string>
+    <string name="title_account_manager">Аккаунты</string>
+    <string name="title_about">О приложении</string>
+    <string name="tab_trending">Популярные</string>
+    <string name="tab_top_paid">Топ платных</string>
+    <string name="tab_top_free">Топ бесплатных</string>
+    <string name="tab_top_charts">Лучшее</string>
+    <string name="tab_for_you">Рекомендуем</string>
+    <string name="tab_top_grossing">Бестселлеры</string>
+    <string name="tab_categories">Категории</string>
+    <string name="purchase_no_file">Не удалось получить файлы</string>
+    <string name="pref_ui_title">Внешний вид</string>
+    <string name="pref_install_mode_services">Aurora Services (Устарели)</string>
+    <string name="pref_install_mode_root">Root-установщик</string>
+    <string name="pref_install_mode_native">Системный установщик (Устарел)</string>
+    <string name="pref_install_delete_title">Удалить APK-файлы после установки</string>
+    <string name="pref_install_delete_summary">Загруженные APK-файлы будут удаляться сразу после установки</string>
+    <string name="onboarding_permission_installer_desc">Разрешить установку приложений из Aurora Store</string>
+    <string name="onboarding_permission_installer">Разрешения установщика</string>
+    <string name="onboarding_permission_esa_desc">Для сохранения файлов с расширением APK (OBB) для больших приложений и игр.</string>
+    <string name="onboarding_permission_esa">Доступ к внешнему хранилищу</string>
+    <string name="onboarding_welcome_select">Как дела\?</string>
+    <string name="onboarding_title_welcome">Добро пожаловать</string>
+    <string name="onboarding_title_permissions">Разрешения</string>
+    <string name="onboarding_permission_select">Aurora Store требует следующих разрешений</string>
+    <string name="device_miui_description">Отключите оптимизацию MIUI, чтобы разрешить установку. В ином случае вы можете выбрать root-установщик или сервисы Aurora.</string>
+    <string name="menu_license">Лицензия</string>
+    <string name="menu_disclaimer">Отказ от ответственности</string>
+    <string name="installer_status_success">Успешно установлено</string>
+    <string name="installer_status_failure_storage">Недостаточно места на диске. Освободите место и попробуйте снова.</string>
+    <string name="installer_status_failure_invalid">Загруженные файлы повреждены. Скачайте приложение заново.</string>
+    <string name="installer_status_failure_incompatible">Это приложение несовместимо с данным устройством</string>
+    <string name="installer_status_failure_conflict">Уже установлена версия, подписанная другим ключом. Сначала удалите ее.</string>
+    <string name="installer_status_failure_session">Не удалось запустить установку. Попробуйте еще раз или выберите в настройках другой установщик.</string>
+    <string name="title_no_network">Нет соединения</string>
+    <string name="installer_status_failure">Не удалось установить приложение</string>
+    <string name="pref_network_title">Сеть</string>
+    <string name="pref_ui_no_for_you_desc">Показать страницу рекомендаций на главном экране</string>
+    <string name="pref_ui_layout_tab">Вкладка по умолчанию</string>
+    <string name="pref_ui_layout">Вкладки</string>
+    <string name="pref_ui_no_for_you">Страница рекомендаций</string>
+    <string name="title_manual_download">Ручная загрузка</string>
+    <string name="toast_aas_token_failed">Не удалось завершить вход через Google. Попробуйте еще раз.</string>
+    <string name="toast_rated_failed">Не удалось поставить оценку</string>
+    <string name="toast_rated_success">Оценка принята, ее отображение может занять некоторое время</string>
+    <string name="toast_export_failed">Экспорт конфигурации устройства не выполнен</string>
+    <string name="toast_export_success">Конфигурация устройства успешно экспортирована</string>
+    <string name="app_updater_service_notif_text">Позволяет загружать приложения в фоновом режиме</string>
+    <string name="app_updater_service_notif_title">Фоновая загрузка приложений</string>
+    <string name="installer_am_unavailable">Установите Менеджер Приложений или смените установщик.</string>
+    <string name="pref_install_mode_am">AppManager</string>
+    <string name="download_progress">Скачивание • <xliff:g id="completed_downloads">%1$d</xliff:g> / <xliff:g id="all_downloads">%2$d</xliff:g> • <xliff:g id="speed">%3$s</xliff:g></string>
+    <string name="session_verifying">Проверка сеанса</string>
+    <string name="menu">Меню</string>
+    <string name="onboarding_permission_notifications_desc">Показывать уведомления о состоянии установки</string>
+    <string name="download_eta_hrs">Осталось %1$d час %2$d мин %3$d сек</string>
+    <string name="download_eta_min">Осталось %1$d мин %2$d сек</string>
+    <string name="download_eta_sec">Осталось %1$d сек</string>
+    <string name="onboarding_permission_notifications">Уведомления</string>
+    <string name="session_good">Все хорошо.</string>
+    <string name="session_init">Подготовка…</string>
+    <string name="title_advanced">Дополнительно</string>
+    <string name="error">Произошла ошибка</string>
+    <string name="permissions_denied">Разрешение не предоставлено</string>
+    <string name="search_hint">Поиск приложений и игр</string>
+    <string name="requesting_new_session">Запрос новой сессии</string>
+    <string name="server_maintenance">Сервер временно недоступен в связи с техническим обслуживанием. Попробуйте позже.</string>
+    <string name="action_import">Импортировать</string>
+    <string name="toast_import_success">Профиль устройства импортирован</string>
+    <string name="toast_import_failed">Не удалось импортировать профиль устройства</string>
+    <string name="notification_updates_available_desc_1">Доступна новая версия <xliff:g id="app_one_name">%1$s</xliff:g></string>
+    <string name="notification_channel_updates">Уведомления об обновлении</string>
+    <plurals name="notification_updates_available">
+        <item quantity="one"><xliff:g id="apps_count">%1$d</xliff:g> доступно обновление</item>
+        <item quantity="few">Доступно <xliff:g id="apps_count">%1$d</xliff:g> обновления</item>
+        <item quantity="many">Доступно <xliff:g id="apps_count">%1$d</xliff:g> обновления</item>
+        <item quantity="other">Доступно <xliff:g id="apps_count">%1$d</xliff:g> обновления</item>
+    </plurals>
+    <string name="notification_updates_available_desc_2"><xliff:g id="app_one_name">%1$s</xliff:g> и <xliff:g id="app_two_name">%2$s</xliff:g></string>
+    <string name="notification_updates_available_desc_3"><xliff:g id="app_one_name">%1$s</xliff:g>, <xliff:g id="app_two_name">%2$s</xliff:g> и <xliff:g id="app_three_name">%3$s</xliff:g></string>
+    <string name="installer_shizuku_unavailable">Shizuku не запущен, либо у Aurora Store нет соответствующих прав. Запустите Shizuku, а затем попробуйте снова.</string>
+    <string name="pref_install_mode_shizuku">Установщик Shizuku</string>
+    <plurals name="notification_updates_available_desc_4">
+        <item quantity="one"><xliff:g id="app_one_name">%1$s</xliff:g>, <xliff:g id="app_two_name">%2$s</xliff:g>, <xliff:g id="app_three_name">%3$s</xliff:g> и еще <xliff:g id="apps_count">%4$d</xliff:g> приложение</item>
+        <item quantity="few"><xliff:g id="app_one_name">%1$s</xliff:g>, <xliff:g id="app_two_name">%2$s</xliff:g>, <xliff:g id="app_three_name">%3$s</xliff:g> и еще <xliff:g id="apps_count">%4$d</xliff:g> приложения</item>
+        <item quantity="many"><xliff:g id="app_one_name">%1$s</xliff:g>, <xliff:g id="app_two_name">%2$s</xliff:g>, <xliff:g id="app_three_name">%3$s</xliff:g> и еще <xliff:g id="apps_count">%4$d</xliff:g> приложений</item>
+        <item quantity="other"><xliff:g id="app_one_name">%1$s</xliff:g>, <xliff:g id="app_two_name">%2$s</xliff:g>, <xliff:g id="app_three_name">%3$s</xliff:g> и еще <xliff:g id="apps_count">%4$d</xliff:g> приложений</item>
+    </plurals>
+    <string name="bad_request">Произошла ошибка. Попробуйте снова через несколько минут.</string>
+    <string name="login_rate_limited">Превышено количество попыток. Подождите несколько минут, а затем попробуйте снова.</string>
+    <string name="server_unreachable">Не удается установить соединение с сервером. Проверьте подключение и попробуйте снова.</string>
+    <string name="failed_generating_session">Не удалось выполнить вход (ошибка <xliff:g id="status_code">%1$d</xliff:g>). Попробуйте позже.</string>
+    <string name="failed_to_fetch_report">Не удалось загрузить отчет о конфиденциальности</string>
+    <string name="access_denied_using_vpn">Сервер отклонил запрос. Если вы используете VPN или Tor, отключите их или попробуйте другого провайдера, а затем повторите попытку.</string>
+    <string name="check_connectivity">Проверьте соединение с интернетом</string>
+    <string name="failed_to_generate_session">Не удалось выполнить вход. Проверьте подключение и попробуйте снова.</string>
+    <string name="verifying_new_session">Проверка новой сессии</string>
+    <string name="app_links_desc">Разрешить Aurora Store открывать поддерживаемые ссылки</string>
+    <string name="app_links_title">Ссылки на приложения</string>
+    <string name="details_ratings_title_hint">Заголовок отзыва</string>
+    <string name="pref_network_proxy_url">URL прокси</string>
+    <string name="toast_proxy_invalid">Используйте формат scheme://host:port, например socks5://127.0.0.1:9050</string>
+    <string name="pref_updates_check_frequency">Частота автоматических обновлений</string>
+    <string name="pref_vending_version_device">По умолчанию (с конфигурации устройства)</string>
+    <string name="pref_vending_version_title">Google Play версия</string>
+    <string name="onboarding_permission_doze">Фоновые загрузки</string>
+    <string name="onboarding_permission_doze_desc">Разрешить Aurora Store загружать и обновлять приложения в фоне</string>
+    <string name="pref_updates_auto">Автоматические обновления</string>
+    <string name="pref_updates_auto_notify">Проверять доступные обновления и уведомлять о них</string>
+    <string name="pref_updates_auto_off">Не обновлять приложения автоматически</string>
+    <string name="pref_updates_auto_install">Проверять доступные обновления и устанавливать их автоматически</string>
+    <string name="action_request_analysis">Запросить новый анализ</string>
+    <string name="download_clear_finished">Очистить завершенные</string>
+    <string name="pref_updates_incompatible">Показывать обновления которые могут не сработать</string>
+    <string name="pref_updates_incompatible_desc">Отображать обновления для несовместимых или отключенных приложений, которые могут не установиться.</string>
+    <string name="action_home_screen">Добавить на главный экран</string>
+    <string name="faqs_subtitle">У вас есть вопросы? Узнайте ответы</string>
+    <string name="source_code_title">Исходный код</string>
+    <string name="privacy_policy_title">Политика конфиденциальности</string>
+    <string name="disclaimer_subtitle">Подотчетность и ответственность</string>
+    <string name="session_installer_subtitle">Сеансовый установщик для разделенных/пакетных файлов APK</string>
+    <string name="session_installer_desc">Рекомендованный, встроенный и поддерживает все версии Android</string>
+    <string name="root_installer_subtitle">Установщик основанный на Shell, использующий Root права суперпользователя</string>
+    <string name="root_installer_desc">Требует права Root/суперпользователя, поддерживает все версии Android.</string>
+    <string name="native_installer_desc">Используйте эту опцию только в том случае, если сессионный установщик не работает на данном устройстве</string>
+    <string name="services_installer_subtitle">Установщик для фоновых установок</string>
+    <string name="services_installer_desc">Требуется, чтобы Aurora Services были установлены как привилегированное системное приложение</string>
+    <string name="am_installer_subtitle">Полнофункциональный менеджер пакетов с открытым исходным кодом</string>
+    <string name="shizuku_installer_desc">Требуется Shizuku или Sui, нужно настроить и выдать разрешения</string>
+    <string name="manual_download_hint">Введите код версии, которую необходимо загрузить</string>
+    <string name="source_code_subtitle">Узнайте, что внутри</string>
+    <string name="privacy_policy_subtitle">Узнайте, как Aurora Store использует ваши данные</string>
+    <string name="native_installer_subtitle">Классический установщик, доступный на всех устройствах</string>
+    <string name="am_installer_desc">Требуется диспетчер приложений, необходим режим adb/root, чтобы произвести установку при включенной оптимизации MIUI</string>
+    <string name="shizuku_installer_subtitle">Использует API системы напрямую с adb/root привилегиями</string>
+    <string name="title_more">Еще</string>
+    <string name="manage_account">Управление профилем</string>
+    <string name="pref_clear_device_owner_title">Удалить запись о владельце устройства</string>
+    <string name="pref_clear_device_owner_summary">Удаляет Aurora Store как приложение владельца устройства</string>
+    <string name="pref_clear_device_owner_desc">Это удалит разрешение у session installer на автоматическую установку приложений. Продолжить?</string>
+    <string name="about_wiki_title">Вики</string>
+    <string name="pref_dispenser_summary">Просмотр и управление провайдерами токенов для анонимной авторизации</string>
+    <string name="add">Добавить</string>
+    <string name="session_login">Пожалуйста, войдите в свой профиль Google Play</string>
+    <string name="about_aurora_store_title">О Aurora Store</string>
+    <string name="about_aurora_store_subtitle">Узнайте больше о Aurora Store</string>
+    <string name="remove">Удалить</string>
+    <string name="pref_dispenser_title">Управление провайдерами</string>
+    <string name="no_dispensers_available">Провайдеры не настроены. Анонимный вход не будет работать, пока вы их не добавите.</string>
+    <string name="add_dispenser_title">Добавить провайдера</string>
+    <string name="add_dispenser_hint">URL провайдера</string>
+    <string name="remove_dispenser_title">Удалить провайдера?</string>
+    <string name="remove_dispenser_summary">Вы хотите удалить провайдера \"<xliff:g id="url">%1$s</xliff:g>\"?</string>
+    <string name="about_wiki_summary">Найдите ответы на часто задаваемые вопросы (ЧаВо), шаги по устранению неполадок и многое другое</string>
+    <string name="about_aurora_store_summary">Aurora Store позволяет искать и загружать приложения из официального магазина Google Play. Вы можете просматривать описания приложений, скриншоты, обновления, отзывы других пользователей и загружать APK-файлы прямо из Google Play на свое устройство. Чтобы использовать Aurora Store, при первом запуске и настройке приложения авторизуйтесь с помощью аккаунта Google Play.\n\nВ отличие от традиционного магазина приложений, Aurora Store не владеет, не лицензирует и не распространяет никакие приложения. Доступ ко всем приложениям, их описаниям, скриншотам и другому контенту в Aurora Store, а также их загрузка и/или отображение осуществляются напрямую из Google Play. Aurora Store работает точно так же, как шлюз или браузер, позволяя вам войти в свой аккаунт Google Play и искать в нем приложения.\n\nОбратите внимание, что Aurora Store не имеет никакого разрешения, спонсорства или одобрения от Google, Google Play, каких-либо приложений, загруженных через Aurora Store, или каких-либо разработчиков приложений; Aurora Store также не имеет никакой аффилированности, сотрудничества или связи с ними.</string>
+    <string name="add_dispenser_summary">Добавьте провайдера токенов в Aurora Store. Они обеспечивают Aurora Store профилями для анонимной авторизации.</string>
+    <string name="pref_network_proxy_url_message">Введите URL прокси в формате http:// или socks5://, чтобы трафик приложения проходил через него. Страница входа в Google не использует прокси. Aurora Store перезапустится для применения изменений.</string>
+    <string name="action_favourite">Избранное</string>
+    <string name="details_no_favourites">Избранные приложения не найдены</string>
+    <string name="title_favourites_manager">Избранные приложения</string>
+    <string name="toast_app_unavailable">Приложение недоступно для вашего устройства</string>
+    <string name="toast_fav_import_failed">Не удалось импортировать избранное из этого файла</string>
+    <string name="toast_fav_export_failed">Не удалось экспортировать избранное</string>
+    <string name="export_app_summary_success">Пакетное приложение успешно экспортировано</string>
+    <string name="export_app_summary_fail">Не удалось экспортировать набор приложений</string>
+    <string name="check_updates">Проверить обновления</string>
+    <string name="export_app_title">Экспортер файлов</string>
+    <string name="export_app_summary">Подождите, экспортируем ваш файл</string>
+    <string name="force_restart_title">Перезапустить Aurora Store</string>
+    <string name="onboarding_permission_installer_legacy_desc">Разрешать установку приложений из неизвестных источников</string>
+    <string name="item_required">Обязательно</string>
+    <string name="item_optional">Не обязательно</string>
+    <string name="details_data_safety_title">Безопасность данных</string>
+    <string name="details_data_safety_subtitle">Практика конфиденциальности и безопасности данных, заявленная разработчиком</string>
+    <string name="force_restart_summary">Необходимо перезапустить Aurora Store для применения новых настроек</string>
+    <string name="made_with_love">Сделано с <xliff:g id="heart_emoji">%1$s</xliff:g> в Индии</string>
+    <string name="status_downloading">Скачивание</string>
+    <string name="status_unavailable">Недоступно</string>
+    <string name="status_completed">Завершено</string>
+    <string name="status_queued">В очереди</string>
+    <string name="authentication_required_title">Необходима аутентификация</string>
+    <string name="authentication_required_unarchive">Пожалуйста, войдите в ваш профиль Google Play, чтобы разархивировать приложение!</string>
+    <string name="checking_updates">Проверка обновлений</string>
+    <string name="status_failed">Не удалось</string>
+    <string name="status_cancelled">Отменено</string>
+    <string name="notification_channel_install">Уведомление об установке</string>
+    <string name="notification_channel_downloads">Уведомление о загрузках</string>
+    <string name="notification_channel_export">Уведомление об экспортировании приложения</string>
+    <string name="filter_latest">Последнее</string>
+    <string name="toast_black_import_failed">Не удалось импортировать этот файл. Воспользуйтесь списком скрытых приложений, экспортированным из Aurora Store.</string>
+    <string name="toast_black_export_success">Список скрытых приложений сохранен</string>
+    <string name="default_spoof">По умолчанию</string>
+    <string name="toast_black_export_failed">Не удалось сохранить список скрытых приложений</string>
+    <string name="status_verifying">Проверка</string>
+    <string name="action_unarchive">Разархивировать</string>
+    <string name="unable_to_open">Не удается открыть приложение</string>
+    <string name="plexus_powered">Работает на Plexus</string>
+    <string name="plexus_progress">Проверка совместимости…</string>
+    <string name="details_compatibility_title">Совместимость</string>
+    <string name="details_compatibility_gms_required_title">Требует Сервисы Google Play</string>
+    <string name="details_compatibility_gms_required_subtitle">Вам может потребоваться установить библиотеку от Google или свободную реализацию, такую как microG.</string>
+    <string name="details_compatibility_gms_not_required_title">Работает без сервисов Google Play</string>
+    <string name="details_compatibility_gms_not_required_subtitle">Данное приложение работает без библиотеки от Google. Тем не менее оно все еще может требовать другие сторонние библиотеки для правильной работы.</string>
+    <string name="details_compatibility_status_compatible">Совместимо: Работает без каких-либо проблем</string>
+    <string name="details_compatibility_status_limited">Ограничено: Работает только с ограниченным функционалом</string>
+    <string name="details_compatibility_status_unsupported">Не поддерживается: Неработоспособно</string>
+    <string name="details_compatibility_status_unknown">Неизвестно: Еще не проверено</string>
+    <string name="details_compatibility_microg">С Проектом microG</string>
+    <string name="details_compatibility_no_gms">Без сервисов Google Play</string>
+    <string name="no_apps_available">Нет доступных приложений</string>
+    <string name="pref_network_microg_login_title">Использовать microG для входа в профили</string>
+    <string name="pref_network_microg_login_desc">Аутентифицировать через microG при входе в профиль Google для упрощенного процесса входа</string>
+    <string name="pref_updates_restrictions_title">Ограничения автоматического обновления</string>
+    <string name="pref_updates_restrictions_metered">Только в сетях без ограничения трафика</string>
+    <string name="pref_updates_restrictions_idle">Когда устройство не используется</string>
+    <string name="pref_updates_restrictions_desc">Настроить ограничения устройства для автоматических обновлений</string>
+    <string name="pref_updates_restrictions_battery">Когда батарея не разряжена</string>
+    <string name="verification_failed">Не удалось проверить загруженные файлы</string>
+    <plurals name="permissions_requested">
+        <item quantity="one"><xliff:g id="number_of_permissions">%1$d</xliff:g> разрешение</item>
+        <item quantity="few"><xliff:g id="number_of_permissions">%1$d</xliff:g> разрешения</item>
+        <item quantity="many"><xliff:g id="number_of_permissions">%1$d</xliff:g> разрешений</item>
+        <item quantity="other"><xliff:g id="number_of_permissions">%1$d</xliff:g> разрешений</item>
+    </plurals>
+    <string name="app_info_downloads">Загрузки</string>
+    <string name="onboarding_title_gsf">Совместимость приложений</string>
+    <string name="onboarding_title_gsf_desc">Отсутствующие зависимости</string>
+    <string name="onboarding_gms_agreement">Я прочитал и согласен с условиями предоставления услуг и политикой конфиденциальности microG</string>
+    <string name="onboarding_gms_microg">microG - это бесплатная альтернатива сервисам Google Play с открытым исходным кодом. Приложения, которым требуются сервисы Google Play, могут вместо них использовать microG, что сохраняет их работоспособность и одновременно защищает вашу конфиденциальность.\n\nmicroG работает в фоновом режиме, когда вы открываете приложение, которому требуются сервисы Google Play.</string>
+    <string name="microg_privacy_policy">Прочитать политику конфиденциальности microG</string>
+    <string name="microg_license_agreement">Прочитать Лицензию и Соглашение microG</string>
+    <string name="microg_website">Посетите сайт проекта microG</string>
+    <string name="action_install_microG">Установите пакет microG</string>
+    <string name="details_data_safety_collect">Данные, которые может собирать это приложение</string>
+    <string name="details_data_safety_collect_none">Разработчик утверждает, что это приложение не собирает данные пользователей.</string>
+    <string name="details_data_safety_shared">Данные, которые может передавать это приложение</string>
+    <string name="details_data_safety_share_none">Разработчик утверждает, что это приложение не передает данные пользователей другим компаниям или организациям.</string>
+    <string name="exodus_tracker_desc">Эта версия приложения может содержать дополнительные трекеры, которые еще не внесены в базу данных Exodus Privacy.</string>
+    <plurals name="exodus_report_trackers">
+        <item quantity="one"><xliff:g id="number_of_trackers">%1$d</xliff:g> известный трекер обнаружен в <xliff:g id="app_version_name">%2$s</xliff:g></item>
+        <item quantity="few"><xliff:g id="number_of_trackers">%1$d</xliff:g> известных трекера обнаружено в <xliff:g id="app_version_name">%2$s</xliff:g></item>
+        <item quantity="many"><xliff:g id="number_of_trackers">%1$d</xliff:g> известных трекеров обнаружено в <xliff:g id="app_version_name">%2$s</xliff:g></item>
+        <item quantity="other">Известных трекеров, найденных в <xliff:g id="app_version_name">%2$s</xliff:g>: <xliff:g id="number_of_trackers">%1$d</xliff:g></item>
+    </plurals>
+    <string name="no_description">Описание отсутствует</string>
+    <string name="details_more_info">Дополнительная информация</string>
+    <string name="details_more_target_api">Цели</string>
+    <string name="details_more_package_name">Название пакета</string>
+    <string name="details_more_content_rating">Рейтинг контента</string>
+    <string name="select_app_for_details">Выберите приложение для получения более подробной информации</string>
+    <string name="action_filter_no_ads">Без рекламы</string>
+    <string name="manual_download_version_error">Код версии может содержать только цифры</string>
+    <string name="preparing_to_install">Подготовка к установке</string>
+    <string name="permission_required">Требуется разрешение</string>
+    <string name="permissions_required">Требуются разрешения</string>
+    <string name="loading">Загрузка в прогрессе</string>
+    <string name="installer_microg_misconfigured">microG не удалось установить приложение. Разрешите установку приложений в настройках сервисов Play Store в microG, а затем попробуйте снова.</string>
+    <string name="pref_install_mode_microg">Установщик MicroG</string>
+    <string name="microg_installer_subtitle">Требует установки дополнительного приложения microG</string>
+    <string name="microg_installer_desc">Помогает пропустить проверку целостности приложения (только для установщика)</string>
+    <string name="force_restart_snack">Перезапустить чтобы применить изменения?</string>
+    <string name="action_retry">Повтор</string>
+    <string name="action_view_on_play">Просмотреть в Play Store</string>
+    <string name="microg_removed_auth_warning">Приложение microG было удалено, поэтому Aurora Store вышел из вашего аккаунта. Авторизуйтесь снова.</string>
+    <string name="header_blacklist_selected">Скрыто вами</string>
+    <string name="header_blacklist_others">Другие</string>
+    <string name="preparing_to_download">Подготовка к загрузке</string>
+    <string name="verifying_downloads">Проверка загрузок</string>
+    <string name="download_failed_storage">Недостаточно места для загрузки этого приложения</string>
+    <string name="installer_fallback_session">Выбранный установщик недоступен, вместо него используется установщик по умолчанию.</string>
+    <string name="app_lock_title">Блокировка приложения</string>
+    <string name="app_lock_summary">Требовать биометрическую аутентификацию или блокировку экрана, чтобы открыть Aurora Store.</string>
+    <string name="app_lock_no_credential">Сначала настройте блокировку экрана (PIN-код, графический ключ, пароль или биометрию) на своем устройстве.</string>
+    <string name="app_lock_locked_message">Для доступа к Aurora Store требуется аутентификация</string>
+    <string name="app_lock_unlock">Разблокировать</string>
+    <string name="app_lock_prompt_title">Разблокировать Aurora Store</string>
+    <string name="app_lock_prompt_subtitle">Введите паттерн блокировки экрана, PIN-код, пароль или отсканируйте отпечаток пальца</string>
+    <string name="notification_channel_alerts">Ошибки и предупреждения</string>
+    <string name="notification_group_activity">Загрузки и обновления</string>
+    <string name="notification_group_alerts">Предупреждения</string>
+    <string name="pref_self_update">Само-обновление</string>
+    <string name="pref_self_update_desc">Предлагать новые сборки Aurora Store во вкладке \"Обновления\".</string>
+    <string name="pref_source_filters_title">Фильтровать приложения из других источников</string>
+    <string name="pref_source_filters_desc_all">Пропустить все приложения, не установленные из Aurora Store</string>
+    <string name="pref_source_filters_desc_none">Ни один установщик не исключен</string>
+    <plurals name="pref_source_filters_desc_count">
+        <item quantity="one">Приложения от %1$d установщика пропущены</item>
+        <item quantity="few">Приложения от %1$d установщиков пропущены</item>
+        <item quantity="many">Приложения от %1$d установщиков пропущены</item>
+        <item quantity="other">%1$d установщик(а) исключены</item>
+    </plurals>
+    <string name="source_filters_installers_header">Определенные установщики</string>
+    <string name="source_filters_add">Добавить установщик</string>
+    <string name="source_filters_add_dialog_hint">Введите имя пакета</string>
+    <string name="source_filters_remove">Удалить установщик</string>
+    <string name="title_notifications">Уведомления</string>
+    <string name="pref_notification_progress">Показывать прогресс загрузки</string>
+    <string name="pref_notification_progress_desc">Показывать детальный прогресс во время загрузки и обновления приложений. Когда отключено, то одно единственное тихое уведомление продолжает загрузки, работая в фоновом режиме.</string>
+    <string name="pref_notification_categories">Категории</string>
+    <string name="pref_notification_categories_desc">Настроить звук и важность для каждого вида уведомления</string>
+    <string name="pref_notification_disabled">Уведомления отключены</string>
+    <string name="pref_notification_disabled_desc">Нажмите, чтобы включить уведомления для Aurora Store</string>
+    <string name="updates_self_header">Самообновление</string>
+    <string name="updates_self_desc">Доступна новая сборка Aurora Store</string>
+    <string name="updates_incompatible_header">Несовместимые обновления</string>
+    <string name="updates_incompatible_desc">Данные обновления системных приложений не могут быть установлены на этой ОС</string>
+    <string name="updates_approval_header">Обновления требуют подтверждения</string>
+    <string name="updates_approval_desc">Эти приложения не были установлены Aurora. При их обновлении будет предложено передать право на обновление приложения.</string>
+    <string name="updates_app_details">Подробности</string>
+    <string name="updates_ignored_header">Игнорируется</string>
+    <string name="updates_ignored_desc">Эти обновления скрыты, пока вы не отмените их игнорирование</string>
+    <string name="action_ignore_all">Игнорировать все обновления</string>
+    <string name="action_ignore_version">Пропустить версию <xliff:g id="version_name">%1$s</xliff:g></string>
+    <string name="action_unignore">Не игнорировать</string>
+    <string name="pref_updates_check_frequency_3h">Каждые 3 часа</string>
+    <string name="pref_updates_check_frequency_6h">Каждые 6 часов</string>
+    <string name="pref_updates_check_frequency_12h">Каждые 12 часов</string>
+    <string name="pref_updates_check_frequency_24h">Каждые 24 часа</string>
+    <string name="pref_updates_check_frequency_3d">Каждые 3 дня</string>
+    <string name="pref_updates_check_frequency_7d">Каждые 7 дней</string>
+    <string name="pref_updates_check_frequency_15d">Каждые 15 дней</string>
+    <string name="pref_ui_theme">Тема</string>
+    <string name="pref_theme_style_system">Определена системой</string>
+    <string name="pref_theme_style_light">Светлая</string>
+    <string name="pref_theme_style_dark">Темная</string>
+    <string name="status_installing">Установка</string>
+    <string name="status_installed">Установлено</string>
+    <plurals name="notification_installed_summary">
+        <item quantity="one">%d приложение установлено</item>
+        <item quantity="few">%d приложения установлено</item>
+        <item quantity="many">%d приложений установлено</item>
+        <item quantity="other">%d приложений установлено</item>
+    </plurals>
+    <plurals name="notification_failed_summary">
+        <item quantity="one">%d приложение не установлено</item>
+        <item quantity="few">%d приложения не установлено</item>
+        <item quantity="many">%d приложений не установлено</item>
+        <item quantity="other">%d приложений не установлено</item>
+    </plurals>
+    <string name="installed_sort_filter">Сортировка и фильтрация</string>
+    <string name="installed_sort_by">Сортировать по</string>
+    <string name="installed_sort_name">Названию</string>
+    <string name="installed_sort_date_installed">Дате установки</string>
+    <string name="installed_sort_date_updated">Дате обновления</string>
+    <string name="installed_sort_package_name">Названию пакета</string>
+    <string name="installed_sort_size">Размеру</string>
+    <string name="installed_sort_ascending">По возрастанию</string>
+    <string name="installed_sort_descending">По убыванию</string>
+    <string name="installed_filter">Фильтр</string>
+    <string name="installed_filter_user_apps">Пользовательские приложения</string>
+    <string name="installed_filter_system_apps">Системные приложения</string>
+    <string name="installed_filter_installer">Установлено из</string>
+    <string name="installed_filter_all">Все</string>
+    <string name="installed_updated_at">Обновлено <xliff:g id="when">%1$s</xliff:g></string>
+    <string name="action_buy">Купить @ %1$s</string>
+    <string name="action_install_all">Установить все</string>
+    <string name="details_review_comment_hint">Опишите свой опыт (необязательно)</string>
+    <string name="details_review_edit">Изменить свой отзыв</string>
+    <string name="details_review_delete">Удалить</string>
+    <string name="details_review_delete_title">Удалить отзыв?</string>
+    <string name="details_review_delete_message">Ваша оценка и отзыв будут удалены из Google Play.</string>
+    <string name="details_your_review">Ваш отзыв</string>
+    <string name="confirm_deeplink_title">Подтвердить внешние ссылки</string>
+    <string name="confirm_deeplink_summary">Запрашивать разрешение перед тем, как открыть список приложений по ссылке, чтобы реклама не запускала Aurora Store без вашего согласия.</string>
+    <string name="confirm_deeplink_sheet_title">Перейти в Aurora Store?</string>
+    <string name="confirm_deeplink_sheet_message">Внешнее приложение пытается открыть Aurora Store</string>
+    <string name="confirm_deeplink_sheet_source">Открыто из %1$s</string>
+    <string name="install_favourites_warning">Для каждого приложения может появиться отдельное окно с запросом на установку.</string>
+    <string name="pref_ui_dynamic_color">Динамические цвета</string>
+    <string name="pref_ui_dynamic_color_desc">Использовать цвета обоев. Отключите для фирменной палитры Авроры.</string>
+    <plurals name="toast_fav_install_enqueued">
+        <item quantity="one">Установка %1$d приложения</item>
+        <item quantity="few">Установка %1$d приложений</item>
+        <item quantity="many">Установка %1$d приложений</item>
+        <item quantity="other">Установка %1$d приложений(я)</item>
+    </plurals>
+    <string name="toast_fav_install_none">Устанавливать нечего</string>
+    <string name="toast_fav_install_failed">Не удалось проверить ваше избранное. Попробуйте снова.</string>
+    <plurals name="favourites_count">
+        <item quantity="one">%1$d избранное</item>
+        <item quantity="few">%1$d избранных</item>
+        <item quantity="many">%1$d избранных</item>
+        <item quantity="other">%1$d избранных</item>
+    </plurals>
+    <string name="account_set_default">Установить по умолчанию</string>
+    <string name="account_default">По умолчанию</string>
+    <string name="account_remove">Удалить</string>
+    <string name="account_remove_title">Удалить аккаунт?</string>
+    <string name="account_remove_message">Удалить %1$s из Aurora Store?</string>
+    <string name="account_remove_last_message">Это ваш единственный аккаунт. Если вы его удалите, то будет осуществлен выход и вы не сможете использовать Aurora Store, пока не авторизуетесь снова.</string>
+    <string name="account_add">Добавить аккаунт</string>
+    <string name="account_add_device">Аккаунты устройств</string>
+    <string name="account_add_google">Войти через Google</string>
+    <string name="account_add_anonymous">Добавить анонимный аккаунт</string>
+    <string name="account_set_default_title">Сменить аккаунт по умолчанию?</string>
+    <string name="account_set_default_message">Aurora Store перезапустится, чтобы использовать новый аккаунт по умолчанию.</string>
+    <string name="account_switching">Переключение аккаунта…</string>
+    <string name="account_adding">Добавление аккаунта…</string>
+    <string name="account_refresh_all">Обновить все аккаунты</string>
+    <string name="account_refreshing">Обновление аккаунтов…</string>
+    <string name="account_refresh_done">Все аккаунты обновлены</string>
+    <string name="account_switch_failed">Не удалось обновить этот аккаунт, поэтому значение по умолчанию не изменилось.</string>
+    <string name="account_add_failed">Не удалось добавить этот аккаунт. Пожалуйста, попробуйте еще раз.</string>
+    <string name="action_switch_account">Сменить аккаунт</string>
+    <plurals name="account_count">
+        <item quantity="one">Всего %1$d аккаунт</item>
+        <item quantity="few">Всего %1$d аккаунта</item>
+        <item quantity="many">Всего %1$d аккаунтов</item>
+        <item quantity="other">Всего %1$d аккаунтов</item>
+    </plurals>
+    <plurals name="account_refresh_failed">
+        <item quantity="one">Не удалось обновить %1$d аккаунт</item>
+        <item quantity="few">Не удалось обновить %1$d аккаунта</item>
+        <item quantity="many">Не удалось обновить %1$d аккаунтов</item>
+        <item quantity="other">Не удалось обновить %1$d аккаунтов</item>
+    </plurals>
+    <string name="exodus_report_history">История версий</string>
+    <plurals name="exodus_history_subtitle">
+        <item quantity="one">%1$s • %2$d трекер</item>
+        <item quantity="few">%1$s • %2$d трекера</item>
+        <item quantity="many">%1$s • %2$d трекеров</item>
+        <item quantity="other">%1$s • %2$d трекеров</item>
+    </plurals>
+    <string name="exodus_latest">Последний</string>
+    <string name="account_exists">Аккаунт уже добавлен</string>
+    <string name="action_update_anyway">Все равно обновить</string>
+    <string name="pref_updates_warn_trackers">Предупреждать о появлении трекеров в обновлениях приложений</string>
+    <string name="pref_updates_warn_trackers_desc">Перед обновлением отображать предупреждение, если в новую версию добавлены трекеры, которых не было в установленной версии</string>
+    <string name="tracker_warning_title">Обнаружены новые трекеры</string>
+    <string name="tracker_warning_desc">В это обновление добавлены трекеры, которых не было в установленной версии:</string>
+    <string name="manual_download_lookup">Посмотреть версии</string>
+    <string name="manual_download_select_version">Выбрать версию</string>
+    <string name="manual_download_no_versions">Известных версий не найдено</string>
+    <string name="manual_download_availability_warning">Некоторые версии могут быть недоступны для скачивания или несовместимы с вашим устройством.</string>
+    <string name="details_more_certificate_hash">Хэш сертификата</string>
+    <string name="action_free_up_space">Освободить место</string>
+    <string name="installer_provider">%1$s · Предоставляется %2$s</string>
+    <string name="insufficient_storage_title">Не хватает места</string>
+    <string name="insufficient_storage_desc">%1$s требуется %2$s, но доступно только %3$s.</string>
+    <string name="insufficient_storage_hint">Освободите %1$s и попробуйте еще раз.</string>
+    <string name="status_awaiting_install">Ожидание подтверждения</string>
+    <string name="notification_install_prompt_pending">Нажмите, чтобы завершить установку</string>
+    <string name="notification_none">Здесь ничего нет</string>
+    <string name="details_more_files">Файлы</string>
+    <plurals name="insufficient_storage_desc_multiple">
+        <item quantity="one">Приложению %1$d требуется %2$s, но доступно только %3$s.</item>
+        <item quantity="few">%1$d приложениям требуется %2$s, но доступно только %3$s.</item>
+        <item quantity="many">%1$d приложениям требуется %2$s, но доступно только %3$s.</item>
+        <item quantity="other">%1$d приложениям требуется %2$s, но доступно только %3$s.</item>
+    </plurals>
+    <string name="download_sort_date_downloaded">Дата загрузки</string>
+    <string name="download_version_unavailable">Версия %1$d недоступна для этого устройства</string>
+    <string name="download_signing_key_rotated">Чтобы обновить это приложение, авторзуйтесь с помощью аккаунта Google: ключ подписи изменился, поэтому анонимные загрузки не могут его обработать</string>
+    <string name="installer_status_aborted">Установка отменена</string>
+    <string name="pref_updates_warn_permissions">Предупреждать о новых разрешениях в обновлениях приложения</string>
+    <string name="pref_updates_warn_permissions_desc">Перед обновлением выводить предупреждение, если новая версия запрашивает разрешения, которых не было в установленной версии</string>
+    <string name="permission_warning_title">Запрошены новые разрешения</string>
+    <string name="permission_warning_desc">Данное обновление запрашивает разрешения, которых у установленной версии нет:</string>
+    <plurals name="updates_skipped_new_permissions">
+        <item quantity="one">Пропущено %1$d обновление, требующее новых разрешений</item>
+        <item quantity="few">Пропущено %1$d обновления, требующих новых разрешений</item>
+        <item quantity="many">Пропущено %1$d обновлений, требующих новых разрешений</item>
+        <item quantity="other">Пропущено %1$d обновлений, требующих новых разрешений</item>
+    </plurals>
+    <string name="permission_new">Новые</string>
+    <string name="details_play_listing">В Google Play</string>
+    <string name="details_top_chart">%1$s из %2$s</string>
+    <string name="action_continue">Продолжить</string>
+    <string name="app_links_owned_title">Ссылки на Play открываются в %1$s</string>
+    <string name="app_links_owned_desc">Android не позволяет приложению Aurora Store открывать ссылки, авторизованные %1$s. Сначала отключите для него функцию Открывать поддерживаемые ссылки, а затем предоставьте это право приложению Aurora Store.</string>
+    <string name="app_links_owned_open">Открыть настройки</string>
+    <string name="review_developer_reply">Ответ разработчика</string>
+    <string name="permission_group_system">Система Android</string>
+    <string name="permission_group_other">Другие</string>
+    <string name="toast_beta_failed">Не удалось обновить регистрацию в бета-версии</string>
+    <string name="toast_beta_left">Вы вышли из бета-программы</string>
+    <string name="google_login_timeout">Google не ответил вовремя. Пожалуйста, авторизуйтесь заново.</string>
+    <string name="toast_spoof_import_invalid">Недопустимая конфигурация устройства: отсутствуют или повреждены поля</string>
+    <string name="toast_spoof_device_invalid">Активная подмена устройства некорректна, восстановлены настройки по умолчанию</string>
+    <string name="session_rejected">Google Play постоянно отклоняет этот вход. Если вы используете VPN, попробуйте подключиться к другому серверу, а затем повторите попытку.</string>
+    <string name="authentication_required_update_check">Для проверки обновлений требуется авторизоваться в аккаунте Google Play; в режиме анонимного доступа проверка сразу нескольких обновлений пока невозможна.</string>
+    <string name="action_unfavourite">Удалить из избранного</string>
+    <plurals name="installed_selected">
+        <item quantity="one">Выбрано %1$d</item>
+        <item quantity="few">Выбрано %1$d</item>
+        <item quantity="many">Выбрано %1$d</item>
+        <item quantity="other">Выбрано %1$d</item>
+    </plurals>
+    <string name="title_languages">Языки</string>
+    <string name="language_selected">Ваши языки</string>
+    <string name="language_primary">Основной · язык приложения и Google Play</string>
+    <string name="language_secondary">Дополнительные файлы языков</string>
+    <string name="language_add">Добавить язык</string>
+    <string name="language_remove">Удалить язык</string>
+    <string name="language_search_hint">Поиск по языку или региону</string>
+    <string name="language_no_results">Не найдено соответствующего языка или региона</string>
+    <string name="installer_dhizuku_unavailable">Dhizuku не установлен или не настроен в качестве владельца устройства. Настройте это в Dhizuku, а затем попробуйте снова.</string>
+    <string name="installer_dhizuku_outdated">Dhizuku устарел. Обновите его до версии 2.9 или более поздней.</string>
+    <string name="pref_install_mode_dhizuku">Установщик Dhizuku</string>
+    <string name="dhizuku_installer_subtitle">Автоматическая установка через Dhizuku (владелец устройства)</string>
+    <string name="dhizuku_installer_desc">Нужен Dhizuku с правами владельца устройства и выданным разрешением; установщиком приложений будет указан Dhizuku</string>
+    <string name="details_more_in_app_purchases">Покупки в приложении</string>
+    <string name="details_more_released_on">Выпущено</string>
+    <string name="about_group_donate">Поддержите проект</string>
+    <string name="action_copy">Скопировать</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="dispenser_restore_default">Восстановить провайдера по умолчанию</string>
+    <string name="dispenser_bad_response">Не удалось прочитать ответ провайдера. Если в этой сети есть страница авторизации, сначала войдите там.</string>
+    <string name="add_dispenser_format">Начинается с https:// или http://</string>
+    <string name="add_dispenser_error_url">Введите полный адрес, начинающийся с https:// или http://</string>
+    <string name="add_dispenser_error_duplicate">Этот провайдер уже есть в списке</string>
+    <string name="remove_dispenser_last"><xliff:g id="url">%1$s</xliff:g> - ваш единственный провайдер. Если вы его удалите, анонимный вход не будет работать до тех пор, пока вы не добавите другой.</string>
+    <string name="dispenser_built_in">Встроенный</string>
+    <string name="about_group_community">Поддержка и сообщество</string>
+    <string name="about_group_legal">Правовая информация</string>
+    <string name="about_whats_new_summary">Информация об обновлениях для каждой версии</string>
+    <string name="about_report_problem">Сообщить о проблеме</string>
+    <string name="about_report_problem_summary">Сообщите об этом разработчикам на GitLab</string>
+    <string name="about_copy_address">Скопировать адрес • <xliff:g id="address">%1$s</xliff:g></string>
+    <string name="about_terms_summary">Условия, с которыми вы соглашаетесь при использовании Google Play</string>
+    <string name="account_anonymous_summary">Общий аккаунт • только бесплатные приложения</string>
+    <string name="account_remove_default_message">%1$s - ваш аккаунт по умолчанию. Его удаление приведет к перезапуску Aurora Store и переключению на другой аккаунт.</string>
+    <string name="account_remove_restart">Удалить и перезапустить</string>
+    <string name="account_add_anonymous_exists">У вас уже есть анонимный аккаунт. Можно иметь только один.</string>
+    <string name="account_default_explainer">Aurora Store использует аккаунт по умолчанию для поиска и проверки обновлений. Чтобы установить приложение с помощью другого аккаунта, воспользуйтесь меню на странице приложения.</string>
+    <string name="action_reset">Перезапустить</string>
+    <string name="action_discard">Отклонить</string>
+    <string name="action_done">Готово</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_turn_off">Отключить</string>
+    <string name="action_select">Выбрать</string>
+    <string name="action_deselect">Отменить выбор</string>
+    <string name="action_more_options">Дополнительные параметры</string>
+    <string name="action_clear_selection">Очистить выбор</string>
+    <string name="action_uninstall_and_install">Удалить и установить</string>
+    <string name="action_install_anyway">Все равно установить</string>
+    <string name="details_downloads">Более <xliff:g id="count">%1$s</xliff:g> скачиваний</string>
+    <string name="details_size_description">Размер загрузки: %1$s</string>
+    <string name="details_data_safety_unavailable">Информация отсутствует</string>
+    <string name="details_data_safety_unavailable_desc">Разработчик не указал, какие данные собирает или передает это приложение.</string>
+    <string name="details_reviews_empty">Отзывов нет</string>
+    <string name="details_reviews_empty_filter">Ни один из отзывов не соответствует этому фильтру. Попробуйте другой.</string>
+    <string name="details_reviews_read_all">Прочитать все отзывы</string>
+    <string name="favorite_added">%1$s добавлено в избранное</string>
+    <string name="favorite_removed">%1$s удалено из избранного</string>
+    <string name="favorite_state_on">В избранном</string>
+    <string name="favorite_state_off">Не в избранном</string>
+    <string name="action_edit_suggestion">Введите “%1$s” в поле поиска</string>
+    <string name="action_install_other_account">Установить с использованием другого аккаунта</string>
+    <string name="action_update_other_account">Обновить с использованием другого аккаунта</string>
+    <string name="account_binding_note">В будущих обновлениях этого приложения также будет использоваться выбранный вами аккаунт. Чтобы отменить этот выбор, выберите аккаунт по умолчанию.</string>
+    <plurals name="download_cancel_all_title">
+        <item quantity="one">Отменить %d загрузку?</item>
+        <item quantity="few">Отменить %d загрузки?</item>
+        <item quantity="many">Отменить %d загрузок?</item>
+        <item quantity="other">Cancel %d downloads?</item>
+    </plurals>
+    <string name="download_cancel_all_confirm">Текущие загрузки остановятся, а остальные не начнутся. Вы сможете повторить каждую из них в этом списке.</string>
+    <string name="download_keep">Продолжить загрузку</string>
+    <string name="download_cleared">%1$s удалено из списка загрузок</string>
+    <string name="download_group_waiting">Ожидание установки</string>
+    <plurals name="download_clear_finished_title">
+        <item quantity="one">Очистить %d завершенную загрузку?</item>
+        <item quantity="few">Очистить %d завершенных загрузки?</item>
+        <item quantity="many">Очистить %d завершенных загрузок?</item>
+        <item quantity="other">Clear %d finished downloads?</item>
+    </plurals>
+    <string name="download_clear_finished_confirm">Завершенные, неудавшиеся и отмененные загрузки будут удалены из списка, а соответствующие им файлы - из системы.</string>
+    <string name="details_download_canceled">Загрузка отменена</string>
+    <plurals name="download_force_clear_all_title">
+        <item quantity="one">Очистить %d загрузку?</item>
+        <item quantity="few">Очистить %d загрузки?</item>
+        <item quantity="many">Очистить %d загрузок?</item>
+        <item quantity="other">Clear all %d downloads?</item>
+    </plurals>
+    <string name="download_force_clear_all_confirm">Текущие загрузки остановятся, а все скачанные файлы будут удалены. Установленные приложения не пострадают.</string>
+    <string name="download_none_desc">Здесь отображаются загруженные вами приложения.</string>
+    <string name="exodus_no_report">Exodus Privacy пока не имеет отчетов об этом приложении</string>
+    <string name="exodus_latest_trackers">Трекеры в %1$s</string>
+    <string name="exodus_show_details">Показать подробности</string>
+    <string name="exodus_hide_details">Скрыть подробности</string>
+    <string name="installer_intro">Выберите способ установки приложений в Aurora Store. Для большинства пользователей подходит сессионный установщик.</string>
+    <string name="installer_group_recommended">Рекомендуется</string>
+    <string name="installer_group_legacy">Устаревший</string>
+    <string name="installer_not_set_up">Не настроено</string>
+    <string name="installer_change">Изменить установщик</string>
+    <string name="installer_microg_unavailable">Установите приложение microG Companion или выберите другой установщик.</string>
+    <string name="title_privacy_security">Конфиденциальность и безопасность</string>
+    <string name="title_accounts_sign_in">Аккаунты и авторизация</string>
+    <string name="pref_accounts_summary">Изменить, добавить или удалить аккаунты, с помощью которых Aurora Store осуществляет авторизацию</string>
+    <string name="pref_group_which_apps">Какие приложения нужно обновить</string>
+    <string name="pref_group_before_updating">Перед обновлением</string>
+    <string name="pref_group_after_installing">После установки</string>
+    <string name="pref_group_your_data">Ваши данные</string>
+    <string name="pref_summary_joined"><xliff:g id="first">%1$s</xliff:g> • <xliff:g id="second">%2$s</xliff:g></string>
+    <string name="pref_notifications_off_summary">Отключить для Aurora Store</string>
+    <string name="pref_language_summary_more"><xliff:g id="languages">%1$s</xliff:g> +<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="pref_accounts_summary_anonymous">Анонимный аккаунт</string>
+    <string name="pref_accounts_summary_google">Аккаунт Google</string>
+    <string name="pref_privacy_summary_lock">Блокировка приложений включена</string>
+    <string name="pref_privacy_summary_proxy">Прокси включен</string>
+    <string name="pref_compatibility_summary_device">Отображается в Google Play как <xliff:g id="device">%1$s</xliff:g></string>
+    <plurals name="pref_permissions_summary_required">
+        <item quantity="one">Отсутствует <xliff:g id="count">%1$d</xliff:g> обязательное разрешение</item>
+        <item quantity="few">Отсутствуют <xliff:g id="count">%1$d</xliff:g> обязательных разрешения</item>
+        <item quantity="many">Отсутствует <xliff:g id="count">%1$d</xliff:g> обязательных разрешений</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> required permissions missing</item>
+    </plurals>
+    <plurals name="pref_permissions_summary_optional">
+        <item quantity="one">Не предоставлено <xliff:g id="count">%1$d</xliff:g> необязательное разрешение</item>
+        <item quantity="few">Не предоставлено <xliff:g id="count">%1$d</xliff:g> необязательных разрешения</item>
+        <item quantity="many">Не предоставлено <xliff:g id="count">%1$d</xliff:g> необязательных разрешений</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> optional permissions not allowed</item>
+    </plurals>
+    <string name="pref_permissions_summary_all">Все разрешения предоставлены</string>
+    <string name="pref_device_profile_summary">Google Play определяет, какие приложения предлагать, исходя из характеристик вашего устройства. Выберите другое устройство, чтобы посмотреть, какие приложения доступны для него.</string>
+    <string name="app_lock_no_screen_lock_message">На этом устройстве больше не настроена блокировка экрана, поэтому Aurora Store не может подтвердить вашу личность. Настройте ее, чтобы продолжить использовать блокировку приложения, или отключите эту функцию.</string>
+    <string name="app_lock_set_screen_lock">Настроить блокировку экрана</string>
+    <string name="app_lock_turn_off">Отключить блокировку приложений</string>
+    <string name="app_lock_timeout_title">Заблокировать позже</string>
+    <string name="app_lock_timeout_immediately">Немедленно</string>
+    <plurals name="app_lock_timeout_seconds">
+        <item quantity="one">Через %d секунду в фоновом режиме</item>
+        <item quantity="few">Через %d секунды в фоновом режиме</item>
+        <item quantity="many">Через %d секунд в фоновом режиме</item>
+        <item quantity="other">%d seconds in the background</item>
+    </plurals>
+    <plurals name="app_lock_timeout_minutes">
+        <item quantity="one">Через %d минуту в фоновом режиме</item>
+        <item quantity="few">Через %d минуты в фоновом режиме</item>
+        <item quantity="many">Через %d минут в фоновом режиме</item>
+        <item quantity="other">%d minutes in the background</item>
+    </plurals>
+    <string name="privacy_reports_title">Отчеты о конфиденциальности</string>
+    <string name="privacy_reports_summary">Показывает трекеры, найденные в каждом приложении (по данным Exodus Privacy), и то, насколько хорошо приложения работают без сервисов Google Play (по данным Plexus). Когда эта функция включена, при открытии страницы приложения имя его пакета отправляется на сервер Aurora и в Plexus.</string>
+    <string name="privacy_reports_off">В настройках отключены отчеты о конфиденциальности</string>
+    <string name="confirm_deeplink_developer">Страница разработчика: %1$s</string>
+    <string name="installer_service_disconnected">Работа Aurora Services прекратилась во время установки.</string>
+    <string name="installer_service_timeout">Aurora Services не отвечают. Попробуйте еще раз или выберите другой установщик.</string>
+    <string name="install_error_title">Не удалось установить</string>
+    <string name="installer_status_failure_older">Более старую версию нельзя установить поверх более новой</string>
+    <string name="pref_install_delete_summary_off">Скачанные файлы сохраняются после установки</string>
+    <string name="pref_reset_all">Сбросить все настройки</string>
+    <string name="pref_reset_all_message">Все настройки вернутся к тому состоянию, в котором они были при установке Aurora Store, включая язык, подмену данных об устройстве, прокси и блокировку приложения. Ваши аккаунты, избранное и скрытые приложения останутся без изменений. После этого Aurora Store перезапустится.</string>
+    <string name="pref_vending_version_named">Google Play <xliff:g id="version">%1$s</xliff:g></string>
+    <string name="pref_vending_version_default_desc">Версия, о которой сообщает подменяемое устройство. Оставьте значение по умолчанию, если приложению не требуется конкретная версия.</string>
+    <string name="pref_network_proxy_off">Отключить</string>
+    <string name="pref_source_filters_desc_fdroid">Приложения из F-Droid пропускаются</string>
+    <plurals name="pref_source_filters_desc_fdroid_count">
+        <item quantity="one">Приложения из F-Droid и еще %1$d установщика пропущены</item>
+        <item quantity="few">Приложения из F-Droid и еще %1$d установщиков пропущены</item>
+        <item quantity="many">Приложения из F-Droid и еще %1$d установщиков пропущены</item>
+        <item quantity="other">"Apps from F-Droid and %1$d other installers are skipped"</item>
+    </plurals>
+    <string name="source_filters_from_header">Обновлять приложения, установленные через</string>
+    <string name="source_filters_any">Любой источник</string>
+    <string name="source_filters_any_desc">За исключением установщиков, которые вы пропустите ниже</string>
+    <string name="source_filters_aurora_only">Только Aurora Store</string>
+    <string name="source_filters_aurora_only_desc">Приложения, установленные через другой магазин или вручную, не проверяются</string>
+    <string name="source_filters_fdroid_desc">Установлено через F-Droid или подписано его ключом</string>
+    <string name="source_filters_pick_title">Пропустить установку</string>
+    <string name="source_filters_pick_empty">На этом устройстве нет других установщиков</string>
+    <string name="source_filters_pick_manual">Введите название пакета</string>
+    <string name="source_filters_installers_overridden">Не используется, пока включена проверка только приложений, установленных через Aurora Store</string>
+    <string name="source_filters_add_invalid">Введите название пакета, например org.fdroid.fdroid</string>
+    <string name="source_filters_add_duplicate">Этот установщик уже есть в списке</string>
+    <string name="asset_pack_warning_title">Некоторые файлы будут отсутствовать</string>
+    <string name="asset_pack_warning_desc">Приложению %1$s нужны пакеты ресурсов - дополнительные файлы, которые может загрузить только Play Маркет после установки. Aurora Store не умеет их скачивать, поэтому приложение запросит Google Play или будет работать не полностью.</string>
+    <string name="details_not_on_play">В Google Play нет страницы этого приложения</string>
+    <string name="details_not_on_play_desc">Возможно, оно было удалено или недоступно в стране этого аккаунта.</string>
+    <string name="details_not_in_country">Недоступно в стране этого аккаунта</string>
+    <plurals name="details_available_countries">
+        <item quantity="one">Доступно в %1$d стране</item>
+        <item quantity="few">Доступно в %1$d странах</item>
+        <item quantity="many">Доступно в %1$d странах</item>
+        <item quantity="other">Disponível em %1$d países</item>
+    </plurals>
+    <string name="no_version_offered">В Google Play нет версии для этого устройства. Если это сообщение появляется для каждого приложения, возможно, Google Play не принимает данные этого устройства. Попробуйте выбрать другое устройство в менеджере подмены.</string>
+    <plurals name="updates_skipped_new_trackers">
+        <item quantity="one">Пропущено %1$d обновление, добавляющее трекеры</item>
+        <item quantity="few">Пропущено %1$d обновления, добавляющих трекеры</item>
+        <item quantity="many">Пропущено %1$d обновлений, добавляющих трекеры</item>
+        <item quantity="other">Skipped %1$d updates that add trackers</item>
+    </plurals>
+    <string name="updates_total_size">Осталось загрузить около <xliff:g id="size">%1$s</xliff:g></string>
+    <string name="updates_new_permissions_badge">Новые разрешения</string>
+    <string name="updates_metered_title">Обновить через лимитное подключение?</string>
+    <plurals name="updates_metered_message">
+        <item quantity="one">Вы используете лимитное подключение, например мобильный интернет. При обновлении %1$d приложения будет загружено около %2$s.</item>
+        <item quantity="few">Вы используете лимитное подключение, например мобильный интернет. При обновлении %1$d приложений будет загружено около %2$s.</item>
+        <item quantity="many">Вы используете лимитное подключение, например мобильный интернет. При обновлении %1$d приложений будет загружено около %2$s.</item>
+        <item quantity="other">You\'re on a metered connection, such as mobile data. Updating %1$d apps downloads about %2$s.</item>
+    </plurals>
+    <plurals name="updates_trackers_title">
+        <item quantity="one">%1$d обновление добавляет трекеры</item>
+        <item quantity="few">%1$d обновления добавляют трекеры</item>
+        <item quantity="many">%1$d обновлений добавляют трекеры</item>
+        <item quantity="other">%1$d updates add trackers</item>
+    </plurals>
+    <string name="updates_trackers_desc">По данным Exodus Privacy, в этих обновлениях есть трекеры, которых нет в установленных версиях:</string>
+    <plurals name="updates_trackers_row">
+        <item quantity="one">%1$s: %2$d новый трекер</item>
+        <item quantity="few">%1$s: %2$d новых трекера</item>
+        <item quantity="many">%1$s: %2$d новых трекеров</item>
+        <item quantity="other">%1$s: %2$d new trackers</item>
+    </plurals>
+    <string name="action_skip_these">Пропустить их</string>
+    <plurals name="updates_skipped_refused">
+        <item quantity="one">Пропущено %1$d обновление, которое Google Play уже отклонил</item>
+        <item quantity="few">Пропущено %1$d обновления, которые Google Play уже отклонил</item>
+        <item quantity="many">Пропущено %1$d обновлений, которые Google Play уже отклонил</item>
+        <item quantity="other">Skipped %1$d updates that Google Play already refused</item>
+    </plurals>
+    <string name="update_refused">Google Play отклонил эту версию: %1$s. При нажатии \"Обновить все\" она будет пропущена.</string>
+    <string name="update_refused_not_available">недоступно для этого аккаунта</string>
+    <string name="update_refused_country">недоступно в стране этого аккаунта</string>
+    <string name="update_refused_incompatible">несовместимо с этим устройством</string>
+    <string name="update_refused_removed">удалено из Google Play</string>
+    <string name="update_refused_needs_account">требуется вход в аккаунт Google</string>
+    <string name="app_marker_update">Доступно обновление</string>
+    <plurals name="install_favourites_title">
+        <item quantity="one">Установить %d приложение?</item>
+        <item quantity="few">Установить %d приложения?</item>
+        <item quantity="many">Установить %d приложений?</item>
+        <item quantity="other">Install %d apps?</item>
+    </plurals>
+    <plurals name="install_favourites_needed">
+        <item quantity="one">%1$d из %2$d ваших избранных приложений еще не установлено.</item>
+        <item quantity="few">%1$d из %2$d ваших избранных приложений еще не установлены.</item>
+        <item quantity="many">%1$d из %2$d ваших избранных приложений еще не установлено.</item>
+        <item quantity="other">%1$d of your %2$d favorites aren\'t installed yet.</item>
+    </plurals>
+    <string name="install_favourites_size">Будет загружено %1$s.</string>
+    <string name="notification_channel_downloads_desc">Показывает ход загрузки приложений</string>
+    <string name="notification_channel_install_desc">Сообщает об установке или обновлении приложения</string>
+    <string name="notification_channel_updates_desc">Сообщает о готовности обновлений</string>
+    <string name="notification_channel_export_desc">Показывает ход и результат экспорта приложения</string>
+    <string name="notification_channel_alerts_desc">Сообщает об ошибках загрузки и установки, а также о действиях, требующих вашего участия, например о повторном входе в аккаунт</string>
+    <string name="install_permission_needed">Сначала разрешите Aurora Store установку приложений</string>
+    <string name="toast_no_settings_page">На этом устройстве отсутствует этот раздел настроек</string>
+    <string name="toast_review_delete_failed">Не удалось удалить ваш отзыв</string>
+    <string name="language_use_system">Использовать язык системы</string>
+    <string name="language_use_system_desc">Как на устройстве: <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="permission_group_unknown">Не задан на этом устройстве</string>
+    <string name="permission_group_sensitive">Требуется ваше подтверждение</string>
+    <string name="permission_sensitive_title">Конфиденциально: %1$s</string>
+    <plurals name="permission_sensitive_count">
+        <item quantity="one">%1$d из %2$d разрешений требует вашего подтверждения, прежде чем приложение сможет его использовать.</item>
+        <item quantity="few">%1$d из %2$d разрешений требуют вашего подтверждения, прежде чем приложение сможет их использовать.</item>
+        <item quantity="many">%1$d из %2$d разрешений требуют вашего подтверждения, прежде чем приложение сможет их использовать.</item>
+        <item quantity="other">%1$d de %2$d permissões requerem sua aprovação antes que o app possa usar.</item>
+    </plurals>
+    <string name="permission_sensitive_none">Нет конфиденциальных разрешений</string>
+    <string name="permission_sensitive_none_desc">Android не будет запрашивать подтверждение ни для одного из них во время работы приложения.</string>
+    <string name="permission_unknown_desc">Ни одно из установленных на этом устройстве приложений не определяет это разрешение, поэтому у Android нет для него описания. Приложения часто определяют собственные разрешения.</string>
+    <string name="webview_unavailable">Для входа через Google требуется компонент Android System WebView, который отсутствует на этом устройстве</string>
+    <string name="google_login_signing_in">Выполняется вход…</string>
+    <string name="google_login_load_failed">Не удалось загрузить страницу входа в аккаунт Google. Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="toast_spoof_imported">Импортировано устройство: <xliff:g id="device">%1$s</xliff:g></string>
+    <string name="spoof_menu_import">Импортировать конфигурацию устройства</string>
+    <string name="spoof_menu_export">Экспортировать реальную конфигурацию устройства</string>
+    <string name="updates_more_options">Дополнительные действия для %1$s</string>
+    <string name="updates_last_checked">Последняя проверка: <xliff:g id="time" example="3 hours ago">%1$s</xliff:g></string>
+    <string name="updates_checked_just_now">Последняя проверка: только что</string>
+    <string name="updates_not_checked">Еще не выполнялась</string>
+    <string name="updates_notice_failed_title">Не удалось проверить наличие обновлений</string>
+    <string name="updates_notice_failed_desc">Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="updates_notice_account_title">Для проверки обновлений требуется аккаунт Google</string>
+    <string name="updates_notice_account_desc">Войдите в аккаунт Google, чтобы проверять обновления.</string>
+    <string name="updates_notice_off_title">Автоматическая проверка обновлений отключена</string>
+    <string name="updates_notice_off_desc">Aurora Store проверяет обновления только по вашему запросу.</string>
+    <string name="splash_other_account">Использовать другой аккаунт</string>
+    <string name="splash_google_desc">Ваш собственный аккаунт Google: купленные приложения, отзывы и бета-программы. Aurora Store никогда не сохраняет ваш пароль.</string>
+    <string name="splash_anonymous_desc">Аккаунт не требуется. Общий аккаунт дает доступ к бесплатным приложениям; вы не сможете покупать приложения, оставлять отзывы и участвовать в бета-программах.</string>
+    <string name="update_sheet_stop_header">Не хотите устанавливать это обновление?</string>
+    <string name="action_ignore_version_desc">Вам будет предложена следующая версия, когда она выйдет</string>
+    <string name="action_ignore_all_desc">Оно останется в разделе Обновления»в списке Игнорируемые без напоминаний об обновлении</string>
+    <string name="action_hide_desc">Скрывает его из разделов Обновления и Мои приложения и игры. Найти его снова можно в меню Еще → Скрытые приложения.</string>
+    <string name="ignored_version_snackbar">Версия <xliff:g id="version_name">%2$s</xliff:g> приложения <xliff:g id="app_name">%1$s</xliff:g> пропущена</string>
+    <string name="ignored_all_snackbar">Обновления для приложения <xliff:g id="app_name">%1$s</xliff:g> игнорируются</string>
+    <string name="error_connection">Не удалось подключиться</string>
+    <string name="error_connection_desc">Проверьте подключение к интернету и повторите попытку.</string>
+    <string name="paging_load_more_failed">Не удалось загрузить больше</string>
+    <string name="permission_blocked_title">Разрешить в настройках</string>
+    <string name="permission_blocked_desc">Android больше не будет запрашивать это разрешение. Вы все еще можете предоставить его в настройках Aurora Store.</string>
+    <string name="search_empty_hint">Поиск по названию, разработчику или имени пакета</string>
+    <string name="search_for">Искать “<xliff:g id="query">%1$s</xliff:g>”</string>
+    <string name="search_recent_title">Недавние запросы</string>
+    <string name="search_filter_min_rating"><xliff:g id="rating">%1$s</xliff:g>+ ★</string>
+    <string name="search_filter_clear">Сбросить фильтр <xliff:g id="filter">%1$s</xliff:g></string>
+    <string name="search_clear_filters">Сбросить фильтры</string>
+    <plurals name="search_filtered_empty">
+        <item quantity="one">Нет результатов с этими фильтрами. Скрыт <xliff:g id="count">%1$d</xliff:g> результат.</item>
+        <item quantity="few">Нет результатов с этими фильтрами. Скрыто <xliff:g id="count">%1$d</xliff:g> результата.</item>
+        <item quantity="many">Нет результатов с этими фильтрами. Скрыто <xliff:g id="count">%1$d</xliff:g> результатов.</item>
+        <item quantity="other">Keine Ergebnisse mit diesen Filtern. <xliff:g id="count">%1$d</xliff:g> Ergebnisse werden ausgeblendet.</item>
+    </plurals>
+    <string name="pref_updates_auto_off_desc">Aurora Store не проверяет обновления самостоятельно. Вы по-прежнему можете проверять их на вкладке Обновления.</string>
+    <string name="pref_updates_auto_notify_desc">Проверяет обновления в фоновом режиме и сообщает, когда они готовы. Android может запросить разрешение на отправку уведомлений.</string>
+    <string name="pref_updates_auto_install_desc">Устанавливает обновления в фоновом режиме там, где это разрешает Android, и сообщает о тех, которые требуют вашего подтверждения. Android может попросить разрешить Aurora Store работу в фоновом режиме.</string>
+    <string name="offline_banner_title">Нет подключения к интернету</string>
+    <string name="offline_banner_desc">Загрузки, избранное и настройки по-прежнему работают</string>
+    <string name="action_network_settings">Настройки сети</string>
+    <string name="action_dismiss">Отклонить</string>
+    <string name="pref_ui_black_theme">Чисто черный</string>
+    <string name="pref_ui_black_theme_desc">Черный фон при темной теме. Экономит заряд на экранах OLED.</string>
+    <string name="pref_ui_black_theme_light">Применяется только к темной теме</string>
+    <string name="no_categories_available">Нет доступных категорий</string>
+    <string name="search_no_results_desc">Проверьте правильность написания, сократите запрос или используйте другие слова.</string>
+    <string name="action_see_all">Показать все</string>
+    <string name="microg_finish_hint">Вы сможете завершить настройку после установки microG. Чтобы пропустить установку microG, снимите флажок выше.</string>
+    <string name="microg_installer_prerequisite_title">Разрешить microG устанавливать приложения</string>
+    <string name="microg_installer_prerequisite_desc">Перед выбором microG разрешите ему установку приложений:\n\nСлужбы Play Маркета (Play Store services) → ⋮ → Настройки установщика приложений (App Installer Settings) → Разрешить установку приложений (Allow App Installation)</string>
+    <string name="microg_installer_open_settings">Открыть настройки microG</string>
+    <string name="microg_settings_unavailable">Не удалось открыть настройки microG. Вместо этого откройте microG из списка приложений.</string>
+    <string name="microg_installer_use">Использовать microG</string>
+    <string name="microg_install_anyway">Все равно установить</string>
+    <string name="microg_install_anyway_warning">Без microG это приложение может не работать или будет постоянно запрашивать сервисы Google Play.</string>
+    <string name="manual_download_version_label">Код версии</string>
+    <string name="manual_download_advanced_desc">Установить по коду версии</string>
+    <string name="manual_download_versions_failed">Не удалось загрузить версии</string>
+    <string name="manual_download_confirm_title">Установить эту версию?</string>
+    <string name="manual_download_confirm_text">%1$s\n\nЗагрузит ее из Google Play и установит.</string>
+    <string name="manual_download_confirm_downgrade">%1$s\n\nЭта версия старше установленной (%2$s). Android не может установить ее поверх более новой версии, поэтому сначала приложение будет удалено вместе со всеми его данными.</string>
+    <string name="manual_download_confirm_keep_data">%1$s\n\nЭта версия старше установленной (%2$s). Она будет установлена поверх нее с сохранением данных приложения.</string>
+    <string name="manual_download_older_than_kept">%1$s\n\nЭту версию невозможно установить. Даже после удаления приложения на устройстве останется версия %2$s, так как она была предустановлена или используется в другом профиле.</string>
+    <string name="manual_download_older">Старее установленной версии (%1$s)</string>
+    <string name="pref_clear_device_owner_confirm">Отключить права владельца устройства для Aurora Store?</string>
+    <string name="pref_clear_device_owner_done">Aurora Store больше не является владельцем устройства</string>
+    <string name="notification_discard_title">Отменить загрузку?</string>
+    <string name="notification_discard_message">Загруженные файлы для приложения %1$s будут удалены. Чтобы установить его позже, Aurora Store загрузит их заново.</string>
+    <string name="toast_blacklist_unreadable">Не удалось прочитать список скрытых приложений, поэтому ничего не изменилось</string>
+    <string name="hidden_apps_desc">Скрытые вами приложения не отображаются в разделах Обновления и Мои приложения и игры.</string>
+    <string name="hidden_import_none">Все приложения из этого файла уже были скрыты</string>
+    <string name="hidden_apps_none">Нет скрытых приложений</string>
+    <plurals name="fav_imported">
+        <item quantity="one">В избранное добавлено %d приложение</item>
+        <item quantity="few">В избранное добавлено %d приложения</item>
+        <item quantity="many">В избранное добавлено %d приложений</item>
+        <item quantity="other">Added %d favorites</item>
+    </plurals>
+    <string name="fav_import_none">В этом файле нет новых избранных приложений</string>
+    <plurals name="fav_exported">
+        <item quantity="one">Экспортировано %d избранное приложение</item>
+        <item quantity="few">Экспортировано %d избранных приложения</item>
+        <item quantity="many">Экспортировано %d избранных приложений</item>
+        <item quantity="other">Exported %d favorites</item>
+    </plurals>
+    <plurals name="blacklist_confirm_select_all">
+        <item quantity="one">Скрыть %d указанное приложение? Оно не будет отображаться в разделах Обновления и Мои приложения и игры.</item>
+        <item quantity="few">Скрыть %d указанных приложения? Оно не будет отображаться в разделах Обновления и Мои приложения и игры.</item>
+        <item quantity="many">Скрыть %d указанных приложения? Оно не будет отображаться в разделах Обновления и Мои приложения и игры.</item>
+        <item quantity="other">Hide the %d apps listed? They will be left out of Updates and My apps &amp; games.</item>
+    </plurals>
+    <string name="free_up_space_unavailable">Не удалось открыть настройки хранилища. Освободите место в настройках устройства и повторите попытку.</string>
+    <plurals name="blacklist_confirm_remove_all">
+        <item quantity="one">Показать снова %d скрытое приложение из списка?</item>
+        <item quantity="few">Показать снова %d скрытых приложения из списка?</item>
+        <item quantity="many">Показать снова %d скрытых приложений из списка?</item>
+        <item quantity="other">Show the %d hidden apps listed again?</item>
+    </plurals>
+    <plurals name="hidden_import_added">
+        <item quantity="one">В скрытые приложения добавлено %d приложение</item>
+        <item quantity="few">В скрытые приложения добавлено %d приложения</item>
+        <item quantity="many">В скрытые приложения добавлено %d приложений</item>
+        <item quantity="other">Added %d apps to your hidden apps</item>
+    </plurals>
+    <plurals name="hidden_apps_count">
+        <item quantity="one">Скрыто %d приложение</item>
+        <item quantity="few">Скрыто %d приложения</item>
+        <item quantity="many">Скрыто %d приложений</item>
+        <item quantity="other">%d apps hidden</item>
+    </plurals>
+    <string name="hidden_hide_all">Скрыть все перечисленные приложения</string>
+    <string name="hidden_show_all">Показать снова все перечисленные приложения</string>
+    <string name="action_hide">Скрыть</string>
+    <string name="action_show_again">Показать снова</string>
+    <string name="action_undo">Вернуть</string>
+    <string name="hidden_snackbar">Приложение \"<xliff:g id="app_name">%1$s</xliff:g>\" скрыто</string>
+    <string name="shown_again_snackbar">Приложение \"<xliff:g id="app_name">%1$s</xliff:g>\" снова показано</string>
+    <string name="header_hidden_skipped">Пропущено согласно вашим настройкам обновления</string>
+    <string name="action_change">Изменить</string>
+    <string name="header_hidden_skipped_desc">Aurora Store не проверяет обновления для этих приложений</string>
+    <string name="hidden_reason_disabled">Отключено на этом устройстве</string>
+    <string name="hidden_reason_not_aurora">Установлено не через Aurora Store</string>
+    <string name="hidden_reason_fdroid">Установлено из F-Droid</string>
+    <string name="hidden_reason_installer">Установлено через <xliff:g id="installer">%1$s</xliff:g></string>
+    <string name="details_downloading_percent">Скачивание, <xliff:g id="percent">%1$s</xliff:g></string>
+    <string name="download_uninstalled">Больше не установлено</string>
+    <string name="notification_none_desc">Здесь отображаются скачанные приложения, ожидающие установки.</string>
+    <string name="device_no_results">Совпадающих устройств не найдено</string>
+    <string name="device_group_phones">Телефоны</string>
+    <string name="device_group_tablets">Планшеты</string>
+    <string name="device_group_computers">Хромбуки и ПК</string>
+    <string name="device_group_tvs">Телевизоры</string>
+    <string name="device_group_watches">Часы</string>
+    <string name="device_group_cars">Автомобили</string>
+    <plurals name="notifications_unread">
+        <item quantity="one">Уведомления, <xliff:g id="count">%1$d</xliff:g> непрочитанное</item>
+        <item quantity="few">Уведомления, <xliff:g id="count">%1$d</xliff:g> непрочитанных</item>
+        <item quantity="many">Уведомления, <xliff:g id="count">%1$d</xliff:g> непрочитанных</item>
+        <item quantity="other">Notifications, <xliff:g id="count">%1$d</xliff:g> unread</item>
+    </plurals>
+    <plurals name="downloads_in_progress">
+        <item quantity="one">Загрузки, выполняется <xliff:g id="count">%1$d</xliff:g></item>
+        <item quantity="few">Загрузки, выполняется <xliff:g id="count">%1$d</xliff:g></item>
+        <item quantity="many">Загрузки, выполняется <xliff:g id="count">%1$d</xliff:g></item>
+        <item quantity="other">Downloads, <xliff:g id="count">%1$d</xliff:g> in progress</item>
+    </plurals>
+    <string name="details_rating_out_of_5">Оценка: %1$s из 5</string>
+    <string name="details_rating_row">%1$s, %2$s</string>
+    <string name="details_review_rating_needed">Выберите оценку в звездах перед публикацией</string>
+    <string name="details_review_next">Следующий отзыв</string>
+    <string name="details_review_previous">Предыдущий отзыв</string>
+    <string name="carousel_scroll_back">Прокрутить назад</string>
+    <string name="carousel_scroll_forward">Прокрутить вперед</string>
+    <plurals name="details_stars">
+        <item quantity="one">%1$d звезда</item>
+        <item quantity="few">%1$d звезды</item>
+        <item quantity="many">%1$d звезд</item>
+        <item quantity="other">%1$d stars</item>
+    </plurals>
+    <plurals name="details_reviews_count">
+        <item quantity="one"><xliff:g id="count">%1$s</xliff:g> отзыв</item>
+        <item quantity="few"><xliff:g id="count">%1$s</xliff:g> отзыва</item>
+        <item quantity="many"><xliff:g id="count">%1$s</xliff:g> отзывов</item>
+        <item quantity="other"><xliff:g id="count">%1$s</xliff:g> reviews</item>
+    </plurals>
+    <string name="details_more_certificate_hash_numbered">Хэш сертификата %1$d</string>
+    <string name="details_compatibility_status_no_reports">Отчетов пока нет</string>
+    <string name="details_compatibility_reports_failed">Не удалось загрузить отчеты сообщества</string>
+    <string name="details_compatibility_gms_used_title">Использует сервисы Google Play</string>
+    <string name="details_compatibility_gms_used_subtitle">Пользователи сообщают, что приложение работает и без них.</string>
+    <string name="details_compatibility_microg_title">Требует сервисы Google Play или microG</string>
+    <string name="details_compatibility_microg_subtitle">Пользователи сообщают, что приложение работает с microG - свободной заменой сервисов Google Play.</string>
+    <plurals name="permission_gate_desc">
+        <item quantity="one">Чтобы продолжить, приложению Aurora Store требуется указанное ниже разрешение. Кнопка Предоставить откроет настройки Android. Предоставьте разрешение там, а затем вернитесь.</item>
+        <item quantity="few">Чтобы продолжить, приложению Aurora Store требуются указанные ниже разрешения. Кнопка Предоставить откроет настройки Android. Предоставьте их там, а затем вернитесь.</item>
+        <item quantity="many">Чтобы продолжить, приложению Aurora Store требуются указанные ниже разрешения. Кнопка Предоставить откроет настройки Android. Предоставьте их там, а затем вернитесь.</item>
+        <item quantity="other">To continue, Aurora Store needs the permissions below. Each Grant button opens Android\'s settings. Allow the permission there, then come back.</item>
+    </plurals>
+    <string name="permission_gate_resumes">Скачивание начнётся автоматически, как только вы предоставите все разрешения.</string>
+    <string name="installed_sort_filter_on">Сортировка и фильтры, применены фильтры</string>
+    <plurals name="installed_count">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="few">%1$d приложения</item>
+        <item quantity="many">%1$d приложений</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <string name="installed_no_match">Совпадающих приложений не найдено</string>
+    <plurals name="installed_uninstall_title">
+        <item quantity="one">Удалить %1$d приложение?</item>
+        <item quantity="few">Удалить %1$d приложения?</item>
+        <item quantity="many">Удалить %1$d приложений?</item>
+        <item quantity="other">Uninstall %1$d apps?</item>
+    </plurals>
+    <plurals name="installed_uninstall_more">
+        <item quantity="one">и еще %1$d</item>
+        <item quantity="few">и еще %1$d</item>
+        <item quantity="many">и еще %1$d</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+    <plurals name="installed_uninstall_skipped">
+        <item quantity="one">%1$d выбранное приложение является системным и не может быть удалено.</item>
+        <item quantity="few">%1$d выбранных приложения являются системными и не могут быть удалены.</item>
+        <item quantity="many">%1$d выбранных приложений являются системными и не могут быть удалены.</item>
+        <item quantity="other">%1$d selected apps are part of the system and can\'t be uninstalled.</item>
+    </plurals>
+    <string name="installed_uninstall_each">Android попросит подтвердить каждое из них.</string>
+    <string name="installed_uninstall_none">Нечего удалять</string>
+    <string name="installed_no_match_desc">Попробуйте другой запрос или сбросьте поиск и фильтры.</string>
+    <string name="updates_sort_relevance">По релевантности</string>
+    <string name="action_view">На весь экран</string>
+    <string name="details_screenshots">Скриншоты</string>
+    <string name="details_screenshot_of">Скриншот %1$d из %2$d</string>
+    <string name="details_screenshot_position">%1$d / %2$d</string>
+    <string name="link_qr_hint">Сосканируйте телефоном, чтобы открыть</string>
+    <string name="language_move_up">Переместить вверх</string>
+    <string name="language_move_down">Переместить вниз</string>
+    <string name="language_reorder_hint">Нажмите и удерживайте, чтобы перетащить язык. Первый язык используется для приложения и Google Play.</string>
+    <string name="login_proxy_warning_title">Вход выполняется в обход прокси</string>
+    <string name="login_proxy_warning">Страница входа Google не может использовать прокси Aurora Store, поэтому Google увидит ваш IP-адрес. Анонимный вход работает через прокси.</string>
+    <string name="pref_updates_restrictions_metered_short">Безлимитная сеть</string>
+    <string name="pref_updates_restrictions_idle_short">Устройство не используется</string>
+    <string name="pref_updates_restrictions_battery_short">Достаточный заряд батареи</string>
+    <string name="pref_updates_restrictions_none">В любое время</string>
+    <string name="pref_updates_limit_battery">Оптимизация заряда батареи включена, поэтому Aurora Store может только уведомлять об обновлениях. Нажмите, чтобы разрешить работу в фоновом режиме.</string>
+    <string name="pref_updates_limit_installer">Выбранный установщик запрашивает подтверждение перед каждой установкой, поэтому вместо автообновления Aurora Store уведомляет вас об обновлениях.</string>
+    <string name="pref_updates_limit_owned">Приложения, установленные или последний раз обновленные через другой магазин, все равно требуют подтверждения перед обновлением. О них Aurora Store будет уведомлять.</string>
+    <string name="pref_updates_notifications_denied">Уведомления отключены, поэтому Aurora Store не сможет сообщать вам об обновлениях.</string>
+    <string name="pref_updates_background_denied">Aurora Store не может устанавливать обновления без разрешения на работу в фоновом режиме.</string>
+    <string name="page_of">Страница <xliff:g id="number">%1$d</xliff:g> из <xliff:g id="total">%2$d</xliff:g></string>
+    <string name="action_grant_named">Предоставить разрешение: <xliff:g id="permission">%1$s</xliff:g></string>
+    <string name="remove_named">Удалить: <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="version_change_to">до</string>
+</resources>

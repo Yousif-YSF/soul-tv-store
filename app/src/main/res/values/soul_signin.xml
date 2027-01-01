@@ -1,0 +1,12 @@
+<resources>
+    <string name="soul_guest">Continue as guest</string>
+    <string name="soul_guest_description">Search without a Google account or dispenser. Some downloads and updates need a Google account.</string>
+    <string name="soul_pointer">Arrows move  ·  OK selects  ·  Menu switches to focus mode</string>
+    <string name="soul_focus">Up / Down change field  ·  OK selects  ·  Menu restores pointer</string>
+    <string name="soul_guest_label">Guest</string>
+    <string name="soul_guest_status">No Google account connected</string>
+    <string name="soul_guest_tip">Search as guest, or try an anonymous session via Aurora.</string>
+    <string name="soul_anon_desc">Anonymous sign-in uses your configured service or the Aurora OSS server. If the service is unavailable, search opens as guest.</string>
+    <string name="soul_guest_fallback">No anonymous session. Opening guest search. Some downloads require a Google account.</string>
+    <string name="soul_refused">The service refused anonymous sign-in (403). Choose guest or check your dispenser.</string>
+</resources>

@@ -1,0 +1,8 @@
+• Stockage demandé si utile
+• Spoof revu (import/export sans stockage)
+• Auto-vérif. MàJ (compte actif requis)
+• Fix libs manquantes (ex. Chrome, Trichrome)
+• Sauvegardes : dossier téléchargements ignoré
+• Installeur Shizuku (Android 8.0+)
+• Android 5.0+ minimum (fin 4.4)
+• Correctifs et améliorations mineurs

@@ -1,0 +1,345 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Aurora OSS
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+package com.aurora.store.compose.ui.sheets
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.requiredSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.res.dimensionResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.fromHtml
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
+import coil3.request.crossfade
+import com.aurora.Constants
+import com.aurora.extensions.openInfo
+import com.aurora.extensions.openPlayStore
+import com.aurora.store.R
+import com.aurora.store.compose.composable.ActionItem
+import com.aurora.store.compose.composable.AuroraBottomSheet
+import com.aurora.store.compose.composable.AuroraFilledTonalButton
+import com.aurora.store.compose.composable.DisclosureRow
+import com.aurora.store.compose.composable.InfoButton
+import com.aurora.store.compose.composable.InfoEntry
+import com.aurora.store.compose.composable.SheetDivider
+import com.aurora.store.compose.composable.VersionChangeText
+import com.aurora.store.compose.composition.LocalMessenger
+import com.aurora.store.compose.navigation.Destination
+import com.aurora.store.compose.ui.commons.AccountChoices
+import com.aurora.store.data.room.account.Account
+import com.aurora.store.data.room.update.Update
+import com.aurora.store.util.PackageUtil
+import com.aurora.store.viewmodel.sheets.AppUpdateViewModel
+
+@Composable
+fun AppUpdateSheet(
+    update: Update,
+    onDismiss: () -> Unit,
+    onNavigateTo: (Destination) -> Unit = {},
+    onUpdateWith: (accountId: String) -> Unit = {},
+    viewModel: AppUpdateViewModel = hiltViewModel()
+) {
+    val context = LocalContext.current
+    val resources = LocalResources.current
+    val messenger = LocalMessenger.current
+    val undo = stringResource(R.string.action_undo)
+    val isBlacklisted = viewModel.blacklistProvider.isBlacklisted(update.packageName)
+    val accounts by viewModel.accounts.collectAsStateWithLifecycle()
+    var showAccounts by rememberSaveable { mutableStateOf(false) }
+    val isPlayStoreInstalled = remember {
+        PackageUtil.isInstalled(context, Constants.PACKAGE_NAME_PLAY_STORE)
+    }
+
+    AuroraBottomSheet(onDismiss = onDismiss) {
+        AppHeader(
+            update = update,
+            onShowDetails = {
+                onNavigateTo(Destination.AppDetails(update.packageName))
+                onDismiss()
+            }
+        )
+
+        if (update.changelog.isNotEmpty()) {
+            ChangelogSection(html = update.changelog)
+        }
+
+        SheetDivider()
+
+        val ignoreVersionLabel = stringResource(R.string.action_ignore_version, update.versionName)
+        Row(
+            modifier = Modifier.padding(start = dimensionResource(R.dimen.spacing_large)),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = stringResource(R.string.update_sheet_stop_header),
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier
+                    .weight(1f)
+                    .semantics { heading() }
+            )
+            InfoButton(
+                title = stringResource(R.string.update_sheet_stop_header),
+                entries = listOfNotNull(
+                    InfoEntry(
+                        title = ignoreVersionLabel,
+                        text = stringResource(R.string.action_ignore_version_desc)
+                    ),
+                    InfoEntry(
+                        title = stringResource(R.string.action_ignore_all),
+                        text = stringResource(R.string.action_ignore_all_desc)
+                    ),
+                    if (isBlacklisted) {
+                        null
+                    } else {
+                        InfoEntry(
+                            title = stringResource(R.string.action_blacklist_add),
+                            text = stringResource(R.string.action_hide_desc)
+                        )
+                    }
+                )
+            )
+        }
+
+        ActionItem(
+            label = ignoreVersionLabel,
+            onClick = {
+                viewModel.ignoreVersion(update.packageName, update.versionCode)
+                messenger.show(
+                    message = resources.getString(
+                        R.string.ignored_version_snackbar,
+                        update.displayName,
+                        update.versionName
+                    ),
+                    actionLabel = undo
+                ) { viewModel.unignore(update.packageName) }
+                onDismiss()
+            }
+        )
+
+        ActionItem(
+            label = stringResource(R.string.action_ignore_all),
+            onClick = {
+                viewModel.ignoreAllUpdates(update.packageName)
+                messenger.show(
+                    message = resources.getString(
+                        R.string.ignored_all_snackbar,
+                        update.displayName
+                    ),
+                    actionLabel = undo
+                ) { viewModel.unignore(update.packageName) }
+                onDismiss()
+            }
+        )
+
+        if (isBlacklisted) {
+            ActionItem(
+                label = stringResource(R.string.action_whitelist),
+                onClick = {
+                    messenger.show(
+                        if (viewModel.unhide(update)) {
+                            resources.getString(
+                                R.string.shown_again_snackbar,
+                                update.displayName
+                            )
+                        } else {
+                            resources.getString(R.string.toast_blacklist_unreadable)
+                        }
+                    )
+                    onDismiss()
+                }
+            )
+        } else {
+            ActionItem(
+                label = stringResource(R.string.action_blacklist_add),
+                onClick = {
+                    if (viewModel.hide(update.packageName)) {
+                        messenger.show(
+                            message = resources.getString(
+                                R.string.hidden_snackbar,
+                                update.displayName
+                            ),
+                            actionLabel = undo
+                        ) { viewModel.unhide(update, restore = true) }
+                    } else {
+                        messenger.show(
+                            resources.getString(R.string.toast_blacklist_unreadable)
+                        )
+                    }
+                    onDismiss()
+                }
+            )
+        }
+
+        // Per-app update override: only meaningful with more than one account. The list's
+        // Update button keeps using the default (or the app's existing binding).
+        if (accounts.size > 1) {
+            SheetDivider()
+
+            AccountAccordion(
+                expanded = showAccounts,
+                onToggle = { showAccounts = !showAccounts },
+                accounts = accounts,
+                onSelect = { account ->
+                    onUpdateWith(account.id)
+                    onDismiss()
+                }
+            )
+        }
+
+        SheetDivider()
+
+        ActionItem(
+            label = stringResource(R.string.action_info),
+            onClick = {
+                context.openInfo(update.packageName)
+                onDismiss()
+            }
+        )
+
+        if (isPlayStoreInstalled) {
+            ActionItem(
+                label = stringResource(R.string.action_view_on_play),
+                onClick = {
+                    context.openPlayStore(update.packageName)
+                    onDismiss()
+                }
+            )
+        }
+    }
+}
+
+@Composable
+private fun AppHeader(update: Update, onShowDetails: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(
+                horizontal = dimensionResource(R.dimen.margin_page),
+                vertical = dimensionResource(R.dimen.spacing_xsmall)
+            ),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.spacing_medium))
+    ) {
+        AsyncImage(
+            model = ImageRequest.Builder(LocalContext.current)
+                .data(update.iconURL)
+                .crossfade(true)
+                .build(),
+            contentDescription = null,
+            modifier = Modifier
+                .requiredSize(dimensionResource(R.dimen.icon_size_medium))
+                .clip(MaterialTheme.shapes.medium)
+        )
+
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = update.displayName,
+                style = MaterialTheme.typography.titleSmall,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            Text(
+                text = update.packageName,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            VersionChangeText(
+                packageName = update.packageName,
+                versionName = update.versionName,
+                versionCode = update.versionCode,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+
+        AuroraFilledTonalButton(onClick = onShowDetails) {
+            Text(stringResource(R.string.updates_app_details))
+        }
+    }
+}
+
+/**
+ * Expandable "update using another account" row. Tapping the header toggles a tinted sub-menu
+ * listing the available accounts, so it reads as a nested section rather than a sibling action.
+ */
+@Composable
+private fun AccountAccordion(
+    expanded: Boolean,
+    onToggle: () -> Unit,
+    accounts: List<Account>,
+    onSelect: (Account) -> Unit
+) {
+    DisclosureRow(
+        modifier = Modifier.padding(horizontal = dimensionResource(R.dimen.spacing_xsmall)),
+        title = stringResource(R.string.action_update_other_account),
+        description = stringResource(R.string.account_binding_note),
+        expanded = expanded,
+        onToggle = onToggle
+    )
+
+    Spacer(Modifier.height(dimensionResource(R.dimen.spacing_xsmall)))
+
+    AnimatedVisibility(
+        visible = expanded,
+        enter = expandVertically() + fadeIn(),
+        exit = shrinkVertically() + fadeOut()
+    ) {
+        AccountChoices(accounts = accounts, onSelect = onSelect)
+    }
+}
+
+@Composable
+private fun ChangelogSection(html: String) {
+    Text(
+        text = stringResource(R.string.details_changelog),
+        style = MaterialTheme.typography.titleSmall,
+        modifier = Modifier.padding(
+            horizontal = dimensionResource(R.dimen.margin_page),
+            vertical = dimensionResource(R.dimen.spacing_xsmall)
+        )
+    )
+
+    Text(
+        text = AnnotatedString.fromHtml(html),
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(
+            horizontal = dimensionResource(R.dimen.margin_page),
+            vertical = dimensionResource(R.dimen.spacing_xsmall)
+        )
+    )
+}

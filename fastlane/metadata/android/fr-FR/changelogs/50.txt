@@ -1,0 +1,9 @@
+• Thème système depuis sombre : UI OK
+• Fenêtres d'accueil sans masquage
+• Liens Play : vérif. compte actif
+• Tiroir limité à l'écran principal
+• Retour quitte l'app sur certains écrans
+• Boutons paramètres : teinte sombre OK
+• Nom d'app visible (rapports Exodus)
+• Améliorations internes (images)
+• MàJ traductions

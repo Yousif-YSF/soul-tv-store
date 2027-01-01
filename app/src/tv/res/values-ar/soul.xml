@@ -1,0 +1,17 @@
+<resources>
+    <string name="soul_try">جرّب البحث عن</string>
+    <string name="soul_suggestions">اقتراحات</string>
+    <string name="soul_results">نتائج البحث عن «%1$s»</string>
+    <string name="soul_clear_history">مسح السجل</string>
+    <string name="soul_empty">لا توجد نتائج لـ «%1$s»</string>
+    <string name="soul_search_failed">تعذّر تحميل النتائج. تحقّق من الاتصال ثم حاول مجددًا.</string>
+    <string name="soul_more_failed">تعذّر تحميل المزيد من النتائج</string>
+    <string name="soul_music">الموسيقى</string>
+    <string name="soul_media">مشغلات الفيديو</string>
+    <string name="soul_files">مديرو الملفات</string>
+    <string name="soul_weather">الطقس</string>
+    <string name="soul_tv_launcher">واجهة تلفزيون متوفرة</string>
+    <string name="soul_standard_launcher">لم يتم العثور على واجهة تلفزيون</string>
+    <string name="soul_tv_listing">يدعم التلفزيون حسب المتجر</string>
+    <string name="soul_tv_unknown">دعم التلفزيون غير مؤكد</string>
+</resources>

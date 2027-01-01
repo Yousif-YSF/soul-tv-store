@@ -1,0 +1,4 @@
+• Correction de l'icône de mise à niveau sur les dispositions RTL
+• Correction des problèmes de pagination et de saisie (IME) à la recherche
+• Correction d'un bogue écrasant le programme d'installation choisi
+• Mise à jour des traductions, de la base Exodus et des certificats racines Google

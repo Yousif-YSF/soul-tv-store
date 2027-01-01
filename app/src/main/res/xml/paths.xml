@@ -1,0 +1,10 @@
+<!--
+  ~ SPDX-FileCopyrightText: 2021 Aurora OSS
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+<paths>
+    <!-- Only downloaded apps and their libraries, which the installers and microG read -->
+    <cache-path
+        name="downloads"
+        path="Downloads/" />
+</paths>

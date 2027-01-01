@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name" translatable="false">Soul TV Store</string>
+    <string name="soul_try">Try a search</string>
+    <string name="soul_suggestions">Suggestions</string>
+    <string name="soul_results">Results for “%1$s”</string>
+    <string name="soul_clear_history">Clear history</string>
+    <string name="soul_empty">No matches for “%1$s”</string>
+    <string name="soul_search_failed">Couldn’t load results. Check your connection and try again.</string>
+    <string name="soul_more_failed">Couldn’t load more results</string>
+    <string name="soul_music">Music</string>
+    <string name="soul_media">Video players</string>
+    <string name="soul_files">File managers</string>
+    <string name="soul_weather">Weather</string>
+    <string name="soul_tv_launcher">TV launcher detected</string>
+    <string name="soul_standard_launcher">No TV launcher detected</string>
+    <string name="soul_tv_listing">TV listed by Play</string>
+    <string name="soul_tv_unknown">TV support unconfirmed</string>
+</resources>
